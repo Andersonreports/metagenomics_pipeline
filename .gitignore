@@ -1,0 +1,22 @@
+# Job run outputs and pipeline data (sequencing reads, alignments, per-run results)
+metagenomics_web/jobs/
+metagenomics_web/jobs.db
+metagenomics_web/data/*.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# EMU vendored tool: large reference database, run outputs, and redundant archives
+EMU/emu-master.zip
+EMU/emu-master/output/
+EMU/emu-master/emu_database/
+EMU/emu-master/emu_default.tar.gz
+EMU/emu-master/INPUT/
+
+# Shell history
+ont/.Rhistory
+
+# OS
+.DS_Store
+Thumbs.db

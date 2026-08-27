@@ -1,0 +1,1751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOP-META-001 | Anderson Clinical Metataxonomic Pipeline</title>
+  <style>
+/* ═══════════════════════════════════════════════
+   RESET & VARIABLES
+═══════════════════════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --navy:      #0d2137;
+  --navy2:     #1a3a5c;
+  --mid:       #2a5f8f;
+  --accent:    #1d72b8;
+  --teal:      #0e7490;
+  --green:     #166534;
+  --red:       #991b1b;
+  --amber:     #92400e;
+  --grey:      #475569;
+  --light:     #f1f5f9;
+  --border:    #cbd5e1;
+  --text:      #0f172a;
+  --subtext:   #334155;
+  --paper:     #ffffff;
+  --stripe:    #f8fafc;
+  --gold:      #b45309;
+}
+body {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.65;
+  color: var(--text);
+  background: #e8edf2;
+  margin: 0;
+  padding: 28px 16px 60px;
+}
+
+/* ═══════════════════════════════════════════════
+   PAGE SHELL
+═══════════════════════════════════════════════ */
+.page {
+  background: var(--paper);
+  max-width: 920px;
+  margin: 0 auto;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.18);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.page-body {
+  padding: 36px 48px 56px;
+}
+
+/* ═══════════════════════════════════════════════
+   DOCUMENT HEADER BANNER
+═══════════════════════════════════════════════ */
+.doc-banner {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 60%, var(--mid) 100%);
+  padding: 0;
+}
+.banner-top {
+  display: flex;
+  align-items: stretch;
+  min-height: 88px;
+}
+.banner-logo {
+  background: rgba(255,255,255,0.1);
+  border-right: 1px solid rgba(255,255,255,0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 24px;
+  gap: 4px;
+  flex-shrink: 0;
+  min-width: 110px;
+}
+.logo-mark {
+  font-size: 22pt;
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: -2px;
+  line-height: 1;
+}
+.logo-sub {
+  font-size: 7pt;
+  color: rgba(255,255,255,0.7);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: center;
+}
+.banner-title {
+  padding: 18px 28px;
+  flex: 1;
+}
+.banner-title h1 {
+  font-size: 15pt;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+}
+.banner-title .subtitle {
+  font-size: 9pt;
+  color: rgba(255,255,255,0.72);
+  margin-top: 5px;
+  letter-spacing: 0.04em;
+}
+.banner-control {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid rgba(255,255,255,0.12);
+}
+.bc-cell {
+  padding: 8px 16px;
+  border-right: 1px solid rgba(255,255,255,0.12);
+}
+.bc-cell:last-child { border-right: none; }
+.bc-label {
+  display: block;
+  font-size: 7pt;
+  font-weight: 700;
+  color: rgba(255,255,255,0.55);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 2px;
+}
+.bc-value {
+  font-size: 9.5pt;
+  font-weight: 600;
+  color: #fff;
+}
+.status-active {
+  display: inline-block;
+  background: #22c55e;
+  color: #fff;
+  font-size: 8pt;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 999px;
+  letter-spacing: 0.06em;
+}
+
+/* ═══════════════════════════════════════════════
+   APPROVAL BLOCK
+═══════════════════════════════════════════════ */
+.approval-section {
+  margin: 28px 0;
+  border: 1.5px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.approval-header {
+  background: var(--navy);
+  color: #fff;
+  padding: 9px 18px;
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.approval-grid {
+  display: grid;
+  grid-template-columns: 120px 1fr 1fr 1fr 120px;
+  border-top: 1px solid var(--border);
+}
+.ag-head {
+  background: var(--light);
+  border-bottom: 1.5px solid var(--border);
+  padding: 7px 12px;
+  font-size: 8.5pt;
+  font-weight: 700;
+  color: var(--navy2);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.ag-cell {
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 14px;
+  font-size: 9.5pt;
+  vertical-align: top;
+}
+.ag-cell:last-child { border-right: none; }
+.ag-role {
+  font-weight: 700;
+  color: var(--navy2);
+  font-size: 9pt;
+}
+.ag-name-block {
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.4;
+}
+.ag-dept {
+  font-size: 8.5pt;
+  color: var(--grey);
+  margin-top: 2px;
+  line-height: 1.4;
+}
+.sig-area {
+  border-top: 1px solid #999;
+  margin-top: 28px;
+  padding-top: 3px;
+  font-size: 7.5pt;
+  color: #999;
+}
+
+/* ═══════════════════════════════════════════════
+   TABLE OF CONTENTS
+═══════════════════════════════════════════════ */
+.toc-block {
+  background: var(--light);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 3px;
+  padding: 20px 26px;
+  margin: 28px 0;
+}
+.toc-block h2 {
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--navy);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 12px;
+  background: none;
+  padding: 0;
+  border: none;
+  page-break-before: avoid;
+}
+.toc-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 32px;
+}
+.toc-cols ol {
+  padding-left: 20px;
+  margin: 0;
+}
+.toc-cols li {
+  margin: 4px 0;
+  font-size: 9.5pt;
+  line-height: 1.5;
+}
+.toc-cols a {
+  color: var(--mid);
+  text-decoration: none;
+}
+.toc-cols a:hover { text-decoration: underline; }
+.toc-sub {
+  list-style: none;
+  padding-left: 14px;
+  margin-top: 3px;
+}
+.toc-sub li { font-size: 9pt; margin: 2px 0; }
+
+/* ═══════════════════════════════════════════════
+   SECTION HEADINGS
+═══════════════════════════════════════════════ */
+h2.sec {
+  font-size: 12.5pt;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(90deg, var(--navy) 0%, var(--navy2) 100%);
+  padding: 10px 18px 10px 16px;
+  border-radius: 3px;
+  margin: 34px 0 18px;
+  letter-spacing: 0.03em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  page-break-after: avoid;
+}
+h2.sec .sec-num {
+  font-size: 9pt;
+  background: rgba(255,255,255,0.18);
+  border-radius: 3px;
+  padding: 2px 8px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  flex-shrink: 0;
+}
+h3.sub {
+  font-size: 11pt;
+  font-weight: 700;
+  color: var(--navy2);
+  border-left: 4px solid var(--accent);
+  padding: 4px 0 4px 12px;
+  margin: 22px 0 12px;
+  page-break-after: avoid;
+}
+h4.mini {
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--subtext);
+  margin: 16px 0 8px;
+  page-break-after: avoid;
+}
+
+/* ═══════════════════════════════════════════════
+   BODY TEXT
+═══════════════════════════════════════════════ */
+p { margin-bottom: 10px; }
+ul, ol { padding-left: 22px; margin-bottom: 10px; }
+li { margin-bottom: 4px; }
+
+/* ═══════════════════════════════════════════════
+   TABLES
+═══════════════════════════════════════════════ */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 20px;
+  font-size: 9.5pt;
+  page-break-inside: avoid;
+}
+.data-table thead tr th {
+  background: var(--navy2);
+  color: #fff;
+  padding: 8px 12px;
+  text-align: left;
+  font-size: 9pt;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border: none;
+}
+.data-table thead tr th:first-child { border-radius: 0; }
+.data-table tbody tr td {
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  vertical-align: top;
+  line-height: 1.5;
+}
+.data-table tbody tr:nth-child(even) td { background: var(--stripe); }
+.data-table tbody tr:hover td { background: #eef4fb; }
+.data-table .col-label { font-weight: 700; white-space: nowrap; }
+.table-note {
+  font-size: 8.5pt;
+  color: var(--grey);
+  font-style: italic;
+  margin: -10px 0 16px;
+}
+
+/* ═══════════════════════════════════════════════
+   STEP PROCEDURE LIST
+═══════════════════════════════════════════════ */
+.proc-list { list-style: none; padding: 0; margin: 14px 0 20px; }
+.proc-item {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-bottom: 10px;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 3px;
+  page-break-inside: avoid;
+}
+.proc-num {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 9.5pt;
+  margin-top: 1px;
+}
+.proc-body { flex: 1; }
+.proc-body b { display: block; margin-bottom: 3px; font-size: 10pt; }
+.proc-note {
+  margin-top: 6px;
+  font-size: 9pt;
+  color: var(--grey);
+  background: #eef4fb;
+  border-radius: 3px;
+  padding: 5px 10px;
+  border-left: 2px solid var(--accent);
+}
+
+/* ═══════════════════════════════════════════════
+   CALLOUT BOXES
+═══════════════════════════════════════════════ */
+.callout {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  border-radius: 4px;
+  padding: 12px 16px;
+  margin: 14px 0;
+  font-size: 10pt;
+  line-height: 1.6;
+  page-break-inside: avoid;
+}
+.callout-icon { font-size: 15pt; flex-shrink: 0; line-height: 1.3; }
+.callout-body { flex: 1; }
+.callout-body strong { display: block; margin-bottom: 3px; }
+.callout.warning  { background: #fffbeb; border-left: 4px solid #f59e0b; }
+.callout.info     { background: #eff6ff; border-left: 4px solid var(--accent); }
+.callout.critical { background: #fef2f2; border-left: 4px solid #dc2626; }
+.callout.success  { background: #f0fdf4; border-left: 4px solid #16a34a; }
+.callout.note     { background: #f0f9ff; border-left: 4px solid var(--teal); }
+
+/* ═══════════════════════════════════════════════
+   PIPELINE FLOW DIAGRAM
+═══════════════════════════════════════════════ */
+.flow-wrap {
+  background: var(--light);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 20px;
+  margin: 16px 0;
+}
+.flow-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.flow-row:last-child { margin-bottom: 0; }
+.flow-step {
+  border-radius: 4px;
+  padding: 8px 14px;
+  font-size: 9pt;
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.3;
+  min-width: 90px;
+}
+.flow-step.phase-0 { background: var(--navy);  color: #fff; }
+.flow-step.phase-1 { background: #1e5f8a;       color: #fff; }
+.flow-step.phase-2 { background: #0e7490;       color: #fff; }
+.flow-step.phase-3 { background: #166534;       color: #fff; }
+.flow-step.phase-4 { background: #6d28d9;       color: #fff; }
+.flow-step.phase-5 { background: var(--gold);   color: #fff; }
+.flow-arrow { color: #94a3b8; font-size: 14pt; padding: 0 2px; }
+.flow-label {
+  font-size: 8pt;
+  font-weight: 700;
+  color: var(--grey);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  width: 100%;
+  margin-bottom: 5px;
+}
+
+/* ═══════════════════════════════════════════════
+   FILE NAMING VISUAL
+═══════════════════════════════════════════════ */
+.filename-block {
+  background: var(--navy);
+  border-radius: 4px;
+  padding: 14px 18px;
+  margin: 12px 0;
+}
+.filename-line {
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 10pt;
+  color: #93c5fd;
+  line-height: 1.9;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.filename-line .fn-tag {
+  font-size: 7.5pt;
+  background: rgba(255,255,255,0.12);
+  color: #d1fae5;
+  border-radius: 3px;
+  padding: 1px 7px;
+  font-family: "Segoe UI", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+.filename-line .fn-input  { color: #fde68a; }
+.filename-line .fn-output { color: #6ee7b7; }
+
+/* ═══════════════════════════════════════════════
+   CODE / MONOSPACE
+═══════════════════════════════════════════════ */
+code {
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 9pt;
+  background: #eef2f7;
+  border: 1px solid #d1dae6;
+  border-radius: 3px;
+  padding: 1px 5px;
+  color: #0e4c7c;
+}
+pre {
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 9pt;
+  background: #0f172a;
+  color: #93c5fd;
+  border-radius: 4px;
+  padding: 14px 18px;
+  overflow-x: auto;
+  margin: 10px 0 16px;
+  line-height: 1.6;
+  page-break-inside: avoid;
+}
+pre .c-green  { color: #6ee7b7; }
+pre .c-yellow { color: #fde68a; }
+pre .c-grey   { color: #64748b; }
+
+/* ═══════════════════════════════════════════════
+   LIBRARY COMPARISON BADGE TABLE
+═══════════════════════════════════════════════ */
+.compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 14px 0;
+}
+.compare-card {
+  border-radius: 4px;
+  border: 1.5px solid var(--border);
+  overflow: hidden;
+}
+.compare-card-head {
+  padding: 9px 16px;
+  font-weight: 700;
+  font-size: 10pt;
+  color: #fff;
+}
+.compare-card-head.idt   { background: #1d4ed8; }
+.compare-card-head.twist { background: #7c3aed; }
+.compare-card-body {
+  padding: 12px 16px;
+  font-size: 9.5pt;
+  background: var(--stripe);
+}
+.compare-card-body ul { margin: 0; padding-left: 16px; }
+.compare-card-body li { margin-bottom: 5px; }
+
+/* ═══════════════════════════════════════════════
+   TROUBLESHOOT ACCORDION
+═══════════════════════════════════════════════ */
+.trouble-item {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  page-break-inside: avoid;
+}
+.trouble-q {
+  background: #f0f4f8;
+  padding: 10px 16px;
+  font-weight: 700;
+  font-size: 10pt;
+  border-bottom: 1px solid var(--border);
+  color: var(--navy2);
+}
+.trouble-q::before { content: "⚠ "; color: #f59e0b; }
+.trouble-a {
+  padding: 10px 16px;
+  font-size: 9.5pt;
+}
+.trouble-a ol, .trouble-a ul { margin: 6px 0 0; }
+
+/* ═══════════════════════════════════════════════
+   BADGES / TAGS
+═══════════════════════════════════════════════ */
+.tag {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 8pt;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.tag-blue   { background: #dbeafe; color: #1e40af; }
+.tag-green  { background: #dcfce7; color: #166534; }
+.tag-red    { background: #fee2e2; color: #991b1b; }
+.tag-amber  { background: #fef3c7; color: #92400e; }
+.tag-grey   { background: #f1f5f9; color: #475569; border: 1px solid var(--border); }
+.tag-purple { background: #ede9fe; color: #5b21b6; }
+
+/* ═══════════════════════════════════════════════
+   SECTION RULE
+═══════════════════════════════════════════════ */
+.sec-rule {
+  border: none;
+  border-top: 2px solid var(--border);
+  margin: 32px 0 0;
+}
+
+/* ═══════════════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════════════ */
+.doc-footer {
+  background: var(--navy);
+  padding: 14px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 8pt;
+  color: rgba(255,255,255,0.6);
+}
+.doc-footer strong { color: #fff; }
+
+/* ═══════════════════════════════════════════════
+   PRINT BUTTON
+═══════════════════════════════════════════════ */
+.print-btn {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  background: var(--navy);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-size: 10pt;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.print-btn:hover { background: var(--mid); }
+
+/* ═══════════════════════════════════════════════
+   PRINT RULES
+═══════════════════════════════════════════════ */
+@media print {
+  body { background: #fff; padding: 0; }
+  .page { box-shadow: none; max-width: 100%; }
+  .page-body { padding: 24px 36px 40px; }
+  .print-btn { display: none; }
+  h2.sec { page-break-before: always; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  h2.sec:first-of-type { page-break-before: avoid; }
+  .doc-banner, .approval-header, .ag-head, .data-table thead th,
+  .proc-num, .banner-control, .compare-card-head, .doc-footer
+  { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+  </style>
+</head>
+<body>
+
+<button class="print-btn no-print" onclick="window.print()">&#128438; Print / Save PDF</button>
+
+<div class="page">
+
+<!-- ═══════════════════════════════════════════════════════════
+     DOCUMENT BANNER
+═══════════════════════════════════════════════════════════ -->
+<div class="doc-banner">
+  <div class="banner-top">
+    <div class="banner-logo">
+      <div class="logo-mark">16S</div>
+      <div class="logo-sub">Metataxonomics</div>
+    </div>
+    <div class="banner-title">
+      <h1>Standard Operating Procedure<br>Anderson Clinical Metataxonomic Pipeline Web Platform</h1>
+      <div class="subtitle">
+        16S rRNA Amplicon Sequencing &nbsp;|&nbsp; Quality Filtering &nbsp;|&nbsp; Host Read Removal &nbsp;|&nbsp; EMU Taxonomic Abundance Analysis
+      </div>
+    </div>
+  </div>
+  <div class="banner-control">
+    <div class="bc-cell">
+      <span class="bc-label">SOP Number</span>
+      <span class="bc-value">SOP-META-001</span>
+    </div>
+    <div class="bc-cell">
+      <span class="bc-label">Version</span>
+      <span class="bc-value">1.0</span>
+    </div>
+    <div class="bc-cell">
+      <span class="bc-label">Effective Date</span>
+      <span class="bc-value">2026-05-16</span>
+    </div>
+    <div class="bc-cell">
+      <span class="bc-label">Next Review</span>
+      <span class="bc-value">2027-05-16</span>
+    </div>
+    <div class="bc-cell">
+      <span class="bc-label">Department</span>
+      <span class="bc-value">Clinical Bioinformatics</span>
+    </div>
+    <div class="bc-cell">
+      <span class="bc-label">Status</span>
+      <span class="bc-value"><span class="status-active">ACTIVE</span></span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     PAGE BODY
+═══════════════════════════════════════════════════════════ -->
+<div class="page-body">
+
+<!-- ─── APPROVAL BLOCK ────────────────────────────────────── -->
+<div class="approval-section">
+  <div class="approval-header">Document Approval and Authorisation</div>
+  <div class="approval-grid">
+    <!-- Header row -->
+    <div class="ag-head" style="border-right:1px solid var(--border);">Role</div>
+    <div class="ag-head" style="border-right:1px solid var(--border);">Name</div>
+    <div class="ag-head" style="border-right:1px solid var(--border);">Department / Title</div>
+    <div class="ag-head" style="border-right:1px solid var(--border);">Signature</div>
+    <div class="ag-head">Date</div>
+
+    <!-- Prepared By -->
+    <div class="ag-cell ag-role" style="border-right:1px solid var(--border);">Prepared By</div>
+    <div class="ag-cell" style="border-right:1px solid var(--border);">
+      <div class="ag-name-block">Anderson Metagenomics Team</div>
+    </div>
+    <div class="ag-cell" style="border-right:1px solid var(--border);">
+      <div class="ag-dept">Clinical Bioinformatics</div>
+    </div>
+    <div class="ag-cell" style="border-right:1px solid var(--border);">
+      <div class="sig-area">Signature</div>
+    </div>
+    <div class="ag-cell">
+      <div class="sig-area">Date</div>
+    </div>
+
+    <!-- Reviewed By -->
+    <div class="ag-cell ag-role" style="border-right:1px solid var(--border);">Reviewed By</div>
+    <div class="ag-cell" style="border-right:1px solid var(--border);">
+      <div class="ag-name-block">Dr. S. Muthukumaran, PhD</div>
+    </div>
+    <div class="ag-cell" style="border-right:1px solid var(--border);">
+      <div class="ag-dept">Team Lead — Clinical Bioinformatics</div>
+    </div>
+    <div class="ag-cell" style="border-right:1px solid var(--border);">
+      <div class="sig-area">Signature</div>
+    </div>
+    <div class="ag-cell">
+      <div class="sig-area">Date</div>
+    </div>
+
+    <!-- Approved By -->
+    <div class="ag-cell ag-role" style="border-right:1px solid var(--border);">Approved By</div>
+    <div class="ag-cell" style="border-right:1px solid var(--border);">
+      <div class="ag-name-block">Dr. Sachin Honguntikar, PhD</div>
+    </div>
+    <div class="ag-cell" style="border-right:1px solid var(--border);">
+      <div class="ag-dept">Head — Clinical Genetics</div>
+    </div>
+    <div class="ag-cell" style="border-right:1px solid var(--border);">
+      <div class="sig-area">Signature</div>
+    </div>
+    <div class="ag-cell">
+      <div class="sig-area">Date</div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── TABLE OF CONTENTS ─────────────────────────────────── -->
+<div class="toc-block">
+  <h2>Table of Contents</h2>
+  <div class="toc-cols">
+    <ol>
+      <li><a href="#s1">Purpose</a></li>
+      <li><a href="#s2">Scope</a></li>
+      <li><a href="#s3">Definitions and Abbreviations</a></li>
+      <li><a href="#s4">Roles and Responsibilities</a></li>
+      <li><a href="#s5">Materials and System Requirements</a></li>
+      <li><a href="#s6">System Architecture Overview</a></li>
+      <li><a href="#s7">Procedure</a>
+        <ul class="toc-sub">
+          <li><a href="#s7-1">7.1 — System Access and Login</a></li>
+          <li><a href="#s7-2">7.2 — Sample File Naming Requirements</a></li>
+          <li><a href="#s7-3">7.3 — Submitting a New Analysis Job</a></li>
+          <li><a href="#s7-4">7.4 — Monitoring a Running Pipeline</a></li>
+          <li><a href="#s7-5">7.5 — Stopping a Running Pipeline</a></li>
+          <li><a href="#s7-6">7.6 — Reviewing and Downloading Results</a></li>
+          <li><a href="#s7-7">7.7 — Archiving Completed Jobs</a></li>
+          <li><a href="#s7-8">7.8 — Deleting a Job</a></li>
+          <li><a href="#s7-9">7.9 — User Account Management</a></li>
+          <li><a href="#s7-10">7.10 — Password Management</a></li>
+        </ul>
+      </li>
+    </ol>
+    <ol start="8">
+      <li><a href="#s8">Pipeline Steps — Technical Detail</a></li>
+      <li><a href="#s9">Output Files and Directory Structure</a></li>
+      <li><a href="#s10">Library Kit Performance: IDT vs Twist</a></li>
+      <li><a href="#s11">Quality Indicators and Acceptance Criteria</a></li>
+      <li><a href="#s12">Troubleshooting</a></li>
+      <li><a href="#s13">References</a></li>
+      <li><a href="#s14">Document Revision History</a></li>
+    </ol>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     1. PURPOSE
+═══════════════════════════════════════════════════════════ -->
+<h2 class="sec" id="s1"><span class="sec-num">01</span> Purpose</h2>
+<p>This Standard Operating Procedure (SOP) defines the validated procedures for operating the <strong>Anderson Clinical Metataxonomic Pipeline Web Platform</strong> — a secure, multi-user, browser-based system for clinical 16S rRNA amplicon sequencing analysis. The platform delivers a controlled, auditable interface for uploading paired-end FASTQ data, executing a standardised bioinformatic workflow (quality control → host-read removal → taxonomic profiling), monitoring pipeline execution, stopping failed runs, reviewing results, and managing analysis history.</p>
+<p>This document ensures consistent, reproducible, and compliant analytical practice across all authorised personnel in line with quality requirements applicable to clinical laboratory bioinformatics workflows.</p>
+
+<!-- ═══════════════════════════════════════════════════════════
+     2. SCOPE
+═══════════════════════════════════════════════════════════ -->
+<h2 class="sec" id="s2"><span class="sec-num">02</span> Scope</h2>
+<p>This SOP applies to all personnel who interact with the Anderson Clinical Metataxonomic Pipeline, including:</p>
+<ul>
+  <li>Laboratory personnel authorised to submit 16S metagenomics samples for analysis.</li>
+  <li>Bioinformatics staff responsible for pipeline management, result interpretation, and system administration.</li>
+  <li>Quality assurance and clinical governance personnel auditing pipeline activities.</li>
+  <li>IT personnel responsible for the hosting system and laboratory network infrastructure.</li>
+</ul>
+<p>This SOP covers the complete operational lifecycle — from raw FASTQ file preparation and upload through pipeline execution, result review, and job archival — on the pipeline server at <code>http://192.168.2.51:8080</code>.</p>
+<p>This SOP does <strong>not</strong> cover: wet-laboratory library preparation (IDT or Twist), sequencer operation, or raw FASTQ quality specification upstream of this platform.</p>
+
+<!-- ═══════════════════════════════════════════════════════════
+     3. DEFINITIONS
+═══════════════════════════════════════════════════════════ -->
+<h2 class="sec" id="s3"><span class="sec-num">03</span> Definitions and Abbreviations</h2>
+<table class="data-table">
+  <thead><tr><th style="width:200px;">Term / Abbreviation</th><th>Definition</th></tr></thead>
+  <tbody>
+    <tr><td class="col-label">16S rRNA</td><td>16S ribosomal RNA gene — the hypervariable amplicon marker target used for bacterial taxonomic identification in metataxonomic studies.</td></tr>
+    <tr><td class="col-label">Metataxonomics</td><td>Culture-independent identification and relative quantification of microbial community members from sequencing data using marker genes.</td></tr>
+    <tr><td class="col-label">FASTQ / .fq.gz</td><td>Standard sequencing read file format. Files from the sequencer are delivered in gzip-compressed format with the <code>.fq.gz</code> extension.</td></tr>
+    <tr><td class="col-label">FASTQ.GZ / .fastq.gz</td><td>Gzip-compressed FASTQ format with the <code>.fastq.gz</code> extension — used for all pipeline-generated output files (fastp-filtered reads, host-removed reads).</td></tr>
+    <tr><td class="col-label">Paired-end reads</td><td>Two sequencing reads generated from both ends of a DNA fragment — R1 (forward) and R2 (reverse) files.</td></tr>
+    <tr><td class="col-label">Sample pair</td><td>The matched R1 and R2 FASTQ files belonging to a single biological sample.</td></tr>
+    <tr><td class="col-label">Job</td><td>A single pipeline execution encompassing one or more sample pairs submitted and analysed together.</td></tr>
+    <tr><td class="col-label">FastQC</td><td>Quality-control tool producing per-base quality metrics, adapter content, and read-length distributions.</td></tr>
+    <tr><td class="col-label">fastp</td><td>Ultrafast FASTQ preprocessor for adapter trimming, quality filtering, and read QC reporting.</td></tr>
+    <tr><td class="col-label">BWA MEM</td><td>Burrows-Wheeler Aligner — aligns reads against the human reference genome for host-read identification.</td></tr>
+    <tr><td class="col-label">samtools</td><td>Suite of tools for BAM/SAM manipulation; used here for sorting, indexing, flagstat, and extracting unmapped reads.</td></tr>
+    <tr><td class="col-label">MultiQC</td><td>Aggregated QC reporting tool that collates FastQC reports into a single HTML dashboard across all samples.</td></tr>
+    <tr><td class="col-label">EMU</td><td>Expectation-Maximisation for taxonomic Uncertainty — short-read 16S abundance profiling tool.</td></tr>
+    <tr><td class="col-label">BAM / BAI</td><td>Binary Alignment Map file (BAM) and its index file (BAI) storing read alignment data.</td></tr>
+    <tr><td class="col-label">GRCh38 / hg38</td><td>Homo sapiens Genome Reference Consortium Build 38 — the human reference genome used for host-read removal.</td></tr>
+    <tr><td class="col-label">IDT</td><td>Integrated DNA Technologies — one of the two library preparation kits used in this laboratory.</td></tr>
+    <tr><td class="col-label">Twist</td><td>Twist Bioscience — the second library preparation kit used in this laboratory.</td></tr>
+    <tr><td class="col-label">Relative abundance</td><td>Proportional representation of each taxon as a fraction of all classified reads; reported by EMU.</td></tr>
+    <tr><td class="col-label">LAN</td><td>Local Area Network — the internal laboratory network; the pipeline server is accessible only within this network.</td></tr>
+    <tr><td class="col-label">SOP</td><td>Standard Operating Procedure.</td></tr>
+    <tr><td class="col-label">SQLite</td><td>Embedded relational database engine storing job records, user accounts, sessions, and audit events.</td></tr>
+  </tbody>
+</table>
+
+<!-- ═══════════════════════════════════════════════════════════
+     4. ROLES AND RESPONSIBILITIES
+═══════════════════════════════════════════════════════════ -->
+<h2 class="sec" id="s4"><span class="sec-num">04</span> Roles and Responsibilities</h2>
+<table class="data-table">
+  <thead><tr><th style="width:180px;">Role</th><th>Responsibilities</th></tr></thead>
+  <tbody>
+    <tr>
+      <td class="col-label">Pipeline Operator<br><span style="font-weight:400;font-size:8.5pt;color:var(--grey);">(Standard User)</span></td>
+      <td>
+        <ul style="margin:0;">
+          <li>Verifies FASTQ file naming conventions before upload.</li>
+          <li>Submits analysis jobs with accurate run number, library kit (IDT or Twist), and sample metadata.</li>
+          <li>Monitors pipeline progress and takes action if a step fails or hangs.</li>
+          <li>Downloads, reviews, and communicates analytical results to the requesting clinician.</li>
+          <li>Archives completed jobs to History and deletes obsolete data per the data retention policy.</li>
+          <li>Does not share login credentials with other personnel.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="col-label">Administrator</td>
+      <td>
+        <ul style="margin:0;">
+          <li>Creates and removes user accounts as personnel join or leave the team.</li>
+          <li>Periodically reviews the audit event log for anomalies.</li>
+          <li>Manages server uptime and restarts the systemd service when required.</li>
+          <li>Maintains and updates this SOP when the platform is modified.</li>
+          <li>Ensures the host reference genome and EMU database remain current.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="col-label">Team Lead<br><small>Dr. S. Muthukumaran, PhD</small></td>
+      <td>
+        <ul style="margin:0;">
+          <li>Reviews this SOP and all subsequent revisions prior to submission for approval.</li>
+          <li>Oversees the bioinformatics team's adherence to this SOP during all analyses.</li>
+          <li>Escalates platform issues or analytical concerns to the Head of Clinical Genetics.</li>
+          <li>Approves changes to pipeline tool versions or reference databases.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="col-label">Head — Clinical Genetics<br><small>Dr. Sachin Honguntikar, PhD</small></td>
+      <td>
+        <ul style="margin:0;">
+          <li>Provides final approval for this SOP and all subsequent revisions.</li>
+          <li>Ensures the pipeline is validated before clinical use and revalidated after significant updates.</li>
+          <li>Reviews and signs off on major non-conformances or system failures.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="col-label">IT / Systems</td>
+      <td>
+        <ul style="margin:0;">
+          <li>Maintains physical security and LAN connectivity of the server.</li>
+          <li>Ensures the server IP remains stable at <code>192.168.2.51</code> or communicates any IP change to the Administrator immediately.</li>
+          <li>Performs regular server backups including the SQLite database and results directory.</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- ═══════════════════════════════════════════════════════════
+     5. MATERIALS AND SYSTEM REQUIREMENTS
+═══════════════════════════════════════════════════════════ -->
+<h2 class="sec" id="s5"><span class="sec-num">05</span> Materials and System Requirements</h2>
+
+<h3 class="sub">5.1 Server (Mother System)</h3>
+<table class="data-table">
+  <thead><tr><th style="width:240px;">Component</th><th>Specification / Value</th></tr></thead>
+  <tbody>
+    <tr><td class="col-label">Operating System</td><td>Linux (Ubuntu LTS)</td></tr>
+    <tr><td class="col-label">Runtime</td><td>Python 3.10+ via Miniconda environment</td></tr>
+    <tr><td class="col-label">Web Server</td><td>Python stdlib <code>ThreadingHTTPServer</code> (single-file, no external framework)</td></tr>
+    <tr><td class="col-label">Database</td><td>SQLite 3 — stored at <code>metagenomics_web/data/pipeline.db</code></td></tr>
+    <tr><td class="col-label">Auto-start Service</td><td><code>metagenomics.service</code> (systemd, starts on every boot)</td></tr>
+    <tr><td class="col-label">Network Address</td><td><code>http://192.168.2.51:8080</code></td></tr>
+    <tr><td class="col-label">Default CPU Threads</td><td>4 (configurable via <code>PIPELINE_THREADS</code> environment variable)</td></tr>
+    <tr><td class="col-label">Maximum Upload Size</td><td>80 GB per job submission</td></tr>
+    <tr><td class="col-label">Session Duration</td><td>30 days (rolling)</td></tr>
+  </tbody>
+</table>
+
+<h3 class="sub">5.2 Installed Bioinformatic Tools</h3>
+<table class="data-table">
+  <thead><tr><th>Tool</th><th>Version / Source</th><th>Role in Pipeline</th></tr></thead>
+  <tbody>
+    <tr><td class="col-label">FastQC</td><td>Conda environment</td><td>Per-sample raw and clean read quality metrics</td></tr>
+    <tr><td class="col-label">fastp</td><td>Conda environment</td><td>Adapter trimming and paired-end quality filtering</td></tr>
+    <tr><td class="col-label">BWA MEM</td><td>Conda environment</td><td>Short-read alignment to the human reference genome</td></tr>
+    <tr><td class="col-label">samtools</td><td>Conda environment</td><td>BAM manipulation, flagstat, and host-read extraction</td></tr>
+    <tr><td class="col-label">MultiQC</td><td>Conda environment</td><td>Aggregated QC report generation</td></tr>
+    <tr><td class="col-label">EMU</td><td><code>EMU/emu-master/emu</code></td><td>16S taxonomic abundance profiling</td></tr>
+    <tr><td class="col-label">openpyxl</td><td>Python library (Conda)</td><td>Excel report generation (fastp comparison, EMU classification)</td></tr>
+  </tbody>
+</table>
+
+<h3 class="sub">5.3 Reference Data</h3>
+<table class="data-table">
+  <thead><tr><th>Resource</th><th>Full Path on Server</th></tr></thead>
+  <tbody>
+    <tr><td class="col-label">Human Reference Genome (GRCh38)</td><td><code>/home/biogenetics/TOOL/GATK_FILES/Homo_sapiens_assembly38.fasta</code></td></tr>
+    <tr><td class="col-label">EMU Taxonomic Database (March 2026)</td><td><code>EMU/emu-master/emu_database/emu_db_mar2026</code></td></tr>
+  </tbody>
+</table>
+
+<h3 class="sub">5.4 Client Workstation Requirements</h3>
+<ul>
+  <li>Connected to the laboratory LAN (<code>192.168.2.x</code> subnet).</li>
+  <li>Modern web browser: Google Chrome v100+, Firefox v100+, Microsoft Edge v100+, or Safari v15+.</li>
+  <li>No additional software installation is required on client workstations.</li>
+</ul>
+
+<!-- ═══════════════════════════════════════════════════════════
+     6. SYSTEM ARCHITECTURE OVERVIEW
+═══════════════════════════════════════════════════════════ -->
+<h2 class="sec" id="s6"><span class="sec-num">06</span> System Architecture Overview</h2>
+<p>The platform follows a single-server, multi-client architecture. All computational analysis runs exclusively on the server. Client workstations access only the browser interface; no analysis software is installed on clients.</p>
+
+<div class="flow-wrap">
+  <div class="flow-label">System Architecture — Data Flow</div>
+  <div class="flow-row">
+    <div class="flow-step phase-0">Client Browser<br><small>LAN workstation</small></div>
+    <div class="flow-arrow">⇄</div>
+    <div class="flow-step phase-1">HTTP Server<br><small>port 8080</small></div>
+    <div class="flow-arrow">⇄</div>
+    <div class="flow-step phase-2">SQLite Database<br><small>pipeline.db</small></div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step phase-3">Pipeline Thread<br><small>daemon thread</small></div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step phase-4">Analysis Tools<br><small>FastQC · fastp · BWA<br>samtools · MultiQC · EMU</small></div>
+  </div>
+</div>
+
+<ul>
+  <li><strong>Authentication:</strong> Cookie-based session tokens; passwords hashed with PBKDF2-SHA256 (260,000 iterations). Sessions expire after 30 days.</li>
+  <li><strong>Concurrency:</strong> Each job runs in a separate Python daemon thread, allowing multiple jobs to queue and execute without blocking the web interface.</li>
+  <li><strong>Audit Trail:</strong> All login events, job submissions, job cancellations, user management actions, and password changes are logged in the SQLite audit table — accessible to admin accounts only.</li>
+  <li><strong>Auto-start:</strong> The <code>metagenomics.service</code> systemd unit restarts the server automatically after any reboot or crash.</li>
+  <li><strong>Data Locality:</strong> All uploaded files and analysis outputs are stored under <code>metagenomics_web/jobs/job_XXXXXX/</code> on the server filesystem.</li>
+</ul>
+
+<!-- ═══════════════════════════════════════════════════════════
+     7. PROCEDURE
+═══════════════════════════════════════════════════════════ -->
+<h2 class="sec" id="s7"><span class="sec-num">07</span> Procedure</h2>
+
+<!-- 7.1 ─────────────────────────────────────────────────────── -->
+<h3 class="sub" id="s7-1">7.1 System Access and Login</h3>
+<div class="callout info">
+  <span class="callout-icon">🔒</span>
+  <div class="callout-body">
+    <strong>Security Requirement</strong>
+    The platform requires individual credentials for each user. Do not share passwords. All login events — including failed attempts — are recorded in the audit log with the user's IP address and timestamp.
+  </div>
+</div>
+<ol class="proc-list">
+  <li class="proc-item">
+    <div class="proc-num">1</div>
+    <div class="proc-body">
+      <b>Open the platform URL in a web browser.</b>
+      Navigate to: <code>http://192.168.2.51:8080</code>
+      <div class="proc-note">The workstation must be connected to the laboratory LAN. If the page does not load, refer to Section 12 — Troubleshooting.</div>
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">2</div>
+    <div class="proc-body">
+      <b>Enter your assigned username and password, then click <em>Sign in</em>.</b>
+      On successful authentication, the <strong>Pipeline Dashboard</strong> is displayed. A failed login is logged in the audit trail.
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">3</div>
+    <div class="proc-body">
+      <b>To log out, click <em>Logout</em> in the top navigation bar.</b>
+      <div class="proc-note">Always log out when leaving a shared workstation unattended.</div>
+    </div>
+  </li>
+</ol>
+
+<!-- 7.2 ─────────────────────────────────────────────────────── -->
+<h3 class="sub" id="s7-2">7.2 Sample File Naming Requirements</h3>
+<div class="callout critical">
+  <span class="callout-icon">⚠</span>
+  <div class="callout-body">
+    <strong>Critical — Verify file names before uploading.</strong>
+    Incorrect naming prevents the pipeline from detecting paired samples. The job will be rejected at submission with a descriptive error message.
+  </div>
+</div>
+
+<h4 class="mini">Raw Input Files (from sequencer — <code>.fq.gz</code>)</h4>
+<p>Raw FASTQ files produced by the sequencer are delivered in <code>.fq.gz</code> format. These are uploaded directly to the platform without renaming.</p>
+<div class="filename-block">
+  <div class="filename-line fn-input">SampleID_R1.fq.gz <span class="fn-tag">RAW · UPLOAD</span></div>
+  <div class="filename-line fn-input">SampleID_R2.fq.gz <span class="fn-tag">RAW · UPLOAD</span></div>
+</div>
+
+<h4 class="mini">Pipeline-Generated Files (<code>.fastq.gz</code>)</h4>
+<p>All reads produced by the pipeline (fastp-filtered reads and host-removed reads) are written with the <code>.fastq.gz</code> extension. These are <em>not</em> uploaded — they are generated automatically.</p>
+<div class="filename-block">
+  <div class="filename-line fn-output">SampleID_R1.fastq.gz <span class="fn-tag">fastp OUTPUT</span></div>
+  <div class="filename-line fn-output">SampleID_R2.fastq.gz <span class="fn-tag">fastp OUTPUT</span></div>
+  <div class="filename-line fn-output" style="margin-top:6px;">SampleID_R1.fastq.gz <span class="fn-tag">HOST-REMOVED OUTPUT</span></div>
+  <div class="filename-line fn-output">SampleID_R2.fastq.gz <span class="fn-tag">HOST-REMOVED OUTPUT</span></div>
+</div>
+
+<div class="callout note">
+  <span class="callout-icon">ℹ</span>
+  <div class="callout-body">The platform also accepts <code>.fastq.gz</code> as an upload format if files have already been converted. Both <code>.fq.gz</code> and <code>.fastq.gz</code> are supported at upload time.</div>
+</div>
+
+<table class="data-table">
+  <thead><tr><th>Requirement</th><th>Detail</th></tr></thead>
+  <tbody>
+    <tr><td class="col-label">Accepted upload extensions</td><td><code>.fq.gz</code> (primary) and <code>.fastq.gz</code> (also accepted)</td></tr>
+    <tr><td class="col-label">Paired-end suffix</td><td><code>_R1</code> (forward) and <code>_R2</code> (reverse) immediately before the extension</td></tr>
+    <tr><td class="col-label">SampleID characters</td><td>Letters, numbers, hyphens, underscores permitted. Spaces and special characters are not permitted.</td></tr>
+    <tr><td class="col-label">Maximum samples per job</td><td>10 paired samples (20 files)</td></tr>
+    <tr><td class="col-label">Completeness requirement</td><td>Both R1 and R2 must be uploaded for every sample. A lone R1 or R2 will be rejected.</td></tr>
+  </tbody>
+</table>
+
+<h4 class="mini">Valid Filename Examples</h4>
+<pre><span class="c-green"># Sequencer output (raw) — fq.gz extension:</span>
+Patient001_R1.fq.gz        Patient001_R2.fq.gz
+ENV-SampleA_R1.fq.gz       ENV-SampleA_R2.fq.gz
+Run76B_S3_L001_R1.fq.gz    Run76B_S3_L001_R2.fq.gz
+
+<span class="c-yellow"># Also accepted if already in fastq.gz format:</span>
+DEEPAIDT_L00_R1.fastq.gz   DEEPAIDT_L00_R2.fastq.gz</pre>
+
+<!-- 7.3 ─────────────────────────────────────────────────────── -->
+<h3 class="sub" id="s7-3">7.3 Submitting a New Analysis Job</h3>
+<ol class="proc-list">
+  <li class="proc-item">
+    <div class="proc-num">1</div>
+    <div class="proc-body">
+      <b>Click the <em>Run Pipeline</em> tab</b> on the Dashboard.
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">2</div>
+    <div class="proc-body">
+      <b>Enter the Run Number</b> (e.g., <code>Run-76B</code>). This field is mandatory and appears as the report header in generated Excel files.
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">3</div>
+    <div class="proc-body">
+      <b>Enter the Batch / Library name</b> — record the library kit used: <code>IDT</code> or <code>Twist</code> (or the full kit identifier). This is mandatory and appears in report headers.
+      <div class="proc-note">Accurately recording the library kit is important for inter-batch QC comparison, as IDT and Twist libraries differ in pipeline runtime and Q30 profile. Refer to Section 10 for details.</div>
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">4</div>
+    <div class="proc-body">
+      <b>Drag-and-drop or click to select the raw <code>.fq.gz</code> files</b> in the upload zone. The file list accumulates across multiple drops. Confirm the file count equals 2 × number of samples.
+      <div class="proc-note">Total upload must not exceed 80 GB. For batches of more than 10 samples, split into multiple submissions.</div>
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">5</div>
+    <div class="proc-body">
+      <b>Complete the sample metadata table.</b> For each detected sample pair:
+      <ul style="margin-top:6px;">
+        <li><strong>Sample Name / Label:</strong> Human-readable clinical identifier (e.g., <code>Patient-001</code>). Appears in the fastp Excel comparison report.</li>
+        <li><strong>Sample Type:</strong> Specimen type (e.g., <code>Endo tissue</code>, <code>Stool</code>). Defaults to <em>Endo tissue</em> if left blank.</li>
+      </ul>
+      <div class="proc-note">These fields are optional but strongly recommended for clinical traceability and report accuracy.</div>
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">6</div>
+    <div class="proc-body">
+      <b>Click <em>Start Pipeline</em>.</b> The system uploads all files, creates the job record, and starts execution immediately. A confirmation message displays the assigned Job ID.
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">7</div>
+    <div class="proc-body">
+      <b>Verify the job appears</b> in the Analysis Jobs table with status <span class="tag tag-blue">running</span> within a few seconds.
+    </div>
+  </li>
+</ol>
+
+<!-- 7.4 ─────────────────────────────────────────────────────── -->
+<h3 class="sub" id="s7-4">7.4 Monitoring a Running Pipeline</h3>
+<p>The Analysis Jobs table auto-refreshes every 5 seconds. No manual page reload is required.</p>
+<table class="data-table">
+  <thead><tr><th>Column</th><th>Description</th></tr></thead>
+  <tbody>
+    <tr><td class="col-label">Job #</td><td>Unique sequential identifier assigned at submission.</td></tr>
+    <tr><td class="col-label">User</td><td>Username of the operator who submitted the job.</td></tr>
+    <tr><td class="col-label">Status</td><td><span class="tag tag-amber">queued</span> <span class="tag tag-blue">running</span> <span class="tag tag-green">completed</span> <span class="tag tag-red">failed</span> <span class="tag tag-grey">cancelled</span></td></tr>
+    <tr><td class="col-label">Files</td><td>Number of FASTQ files uploaded.</td></tr>
+    <tr><td class="col-label">Samples</td><td>Number of detected paired samples.</td></tr>
+    <tr><td class="col-label">Progress</td><td>Visual progress bar and percentage of pipeline steps completed.</td></tr>
+    <tr><td class="col-label">Time Remaining</td><td>Estimated time to completion based on the current average step duration (ETA).</td></tr>
+    <tr><td class="col-label">Current Task</td><td>Name of the pipeline step currently executing.</td></tr>
+  </tbody>
+</table>
+<ol class="proc-list">
+  <li class="proc-item">
+    <div class="proc-num">1</div>
+    <div class="proc-body">
+      <b>Click any job row to open the step-by-step progress panel.</b>
+      Each step is listed with its status and start/completion timestamps.
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">2</div>
+    <div class="proc-body">
+      <b>Review the pipeline log below the step panel.</b>
+      Displays the last 20,000 characters of the live <code>pipeline.log</code>, including all tool commands, exit codes, and error messages. This is the primary diagnostic resource when a step fails.
+    </div>
+  </li>
+</ol>
+<div class="callout info">
+  <span class="callout-icon">ℹ</span>
+  <div class="callout-body">Runtime depends on sample count, file size, and server load. IDT library samples consistently run faster than Twist library samples due to differences in read depth and read characteristics (see Section 10 for details). A single IDT sample typically completes in 15–40 minutes; a Twist sample may take 30–90 minutes. Batches of 10 samples may take 2–10 hours.</div>
+</div>
+
+<!-- 7.5 ─────────────────────────────────────────────────────── -->
+<h3 class="sub" id="s7-5">7.5 Stopping a Running Pipeline</h3>
+<div class="callout warning">
+  <span class="callout-icon">⚠</span>
+  <div class="callout-body">
+    <strong>Warning — Irreversible Action.</strong>
+    Stopping a pipeline terminates the running tool immediately. Partial results produced before the stop point will be present in the job folder but the analysis will be incomplete. A stopped job cannot be resumed — it must be deleted and re-submitted.
+  </div>
+</div>
+<p>Use the Stop function when: incorrect files were uploaded; a step is hanging without progress; or server resources must be freed urgently.</p>
+<ol class="proc-list">
+  <li class="proc-item">
+    <div class="proc-num">1</div>
+    <div class="proc-body">
+      <b>Locate the running job</b> in the Analysis Jobs table. Confirm status is <span class="tag tag-blue">running</span>.
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">2</div>
+    <div class="proc-body">
+      <b>Click the red <em>Stop</em> button</b> in the job's action column.
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">3</div>
+    <div class="proc-body">
+      <b>Confirm the action</b> in the browser dialog: <em>"Stop Job #N? The pipeline will be terminated immediately."</em>
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">4</div>
+    <div class="proc-body">
+      <b>Verify the job status changes to <span class="tag tag-grey">cancelled</span></b> within a few seconds. The running tool receives a kill signal and terminates within 0.5 seconds. The cancellation event is recorded in the pipeline log and audit log.
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">5</div>
+    <div class="proc-body">
+      <b>Delete the cancelled job</b> using the <em>Delete</em> button when no longer needed, or retain it for log inspection.
+    </div>
+  </li>
+</ol>
+
+<!-- 7.6 ─────────────────────────────────────────────────────── -->
+<h3 class="sub" id="s7-6">7.6 Reviewing and Downloading Results</h3>
+<ol class="proc-list">
+  <li class="proc-item">
+    <div class="proc-num">1</div>
+    <div class="proc-body">
+      <b>Click the <em>Results</em> tab</b> on the Dashboard. All jobs are listed with their metadata and a file browser.
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">2</div>
+    <div class="proc-body">
+      <b>Expand a sample accordion</b> to browse its output categories: Raw FastQC, Clean FastQC, fastp QC, EMU Abundance, Host BAM, Host-Removed FASTQ. Shared sections (MultiQC, Summary Reports, Host Contamination, Pipeline Log) appear below the per-sample sections.
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">3</div>
+    <div class="proc-body">
+      <b>Click any file link to download it individually.</b>
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">4</div>
+    <div class="proc-body">
+      <b>Click <em>Download All</em></b> to receive a ZIP archive of all output files, preserving the organised folder structure. The archive is named <code>job_N_outputs.zip</code>.
+    </div>
+  </li>
+</ol>
+<div class="callout note">
+  <span class="callout-icon">ℹ</span>
+  <div class="callout-body">Output files appear in the Results tab as each pipeline step completes — they do not wait for the entire job to finish. Partial results can be reviewed while the pipeline is still running.</div>
+</div>
+
+<!-- 7.7 ─────────────────────────────────────────────────────── -->
+<h3 class="sub" id="s7-7">7.7 Archiving a Completed Job to History</h3>
+<p>The Dashboard displays only active (non-archived) jobs. Once a job is completed, reviewed, and its results have been downloaded or documented, move it to History.</p>
+<ol class="proc-list">
+  <li class="proc-item">
+    <div class="proc-num">1</div>
+    <div class="proc-body"><b>Confirm the job status is <span class="tag tag-green">completed</span>.</b></div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">2</div>
+    <div class="proc-body">
+      <b>Click <em>Move to History</em></b> in the job's action column. The job disappears from the Dashboard and is accessible via the <strong>History</strong> page. All output files remain available for download.
+    </div>
+  </li>
+</ol>
+
+<!-- 7.8 ─────────────────────────────────────────────────────── -->
+<h3 class="sub" id="s7-8">7.8 Deleting a Job</h3>
+<div class="callout critical">
+  <span class="callout-icon">⛔</span>
+  <div class="callout-body">
+    <strong>Irreversible — Permanent Data Deletion.</strong>
+    Deleting a job permanently removes all uploaded FASTQ files, all analysis outputs, and the job record. Ensure all required data has been downloaded and documented before deleting.
+  </div>
+</div>
+<ol class="proc-list">
+  <li class="proc-item">
+    <div class="proc-num">1</div>
+    <div class="proc-body"><b>Ensure all required results have been downloaded</b> or the run is confirmed as no longer needed.</div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">2</div>
+    <div class="proc-body">
+      <b>Click <em>Delete</em></b> in the action column. Running jobs cannot be deleted; cancel them first (Section 7.5).
+    </div>
+  </li>
+  <li class="proc-item">
+    <div class="proc-num">3</div>
+    <div class="proc-body"><b>Confirm</b> the deletion in the browser dialog.</div>
+  </li>
+</ol>
+
+<!-- 7.9 ─────────────────────────────────────────────────────── -->
+<h3 class="sub" id="s7-9">7.9 User Account Management (Administrator Only)</h3>
+<div class="callout info">
+  <span class="callout-icon">👤</span>
+  <div class="callout-body">The <strong>Users</strong> page is visible only to accounts with the <strong>Admin</strong> role.</div>
+</div>
+<h4 class="mini">Creating a New User</h4>
+<ol class="proc-list">
+  <li class="proc-item"><div class="proc-num">1</div><div class="proc-body"><b>Navigate to <em>Users</em></b> in the top navigation bar.</div></li>
+  <li class="proc-item"><div class="proc-num">2</div><div class="proc-body"><b>Enter username</b> (3–40 characters: letters, numbers, underscores, hyphens, dots).</div></li>
+  <li class="proc-item"><div class="proc-num">3</div><div class="proc-body"><b>Enter a temporary password</b> (minimum 8 characters). Communicate this securely to the new user and instruct them to change it immediately via the Security page.</div></li>
+  <li class="proc-item"><div class="proc-num">4</div><div class="proc-body"><b>Select Role:</b> <em>User</em> for standard operators; <em>Admin</em> for personnel requiring user management and audit access.</div></li>
+  <li class="proc-item"><div class="proc-num">5</div><div class="proc-body"><b>Click <em>Create Account</em>.</b></div></li>
+</ol>
+<h4 class="mini">Removing a User</h4>
+<ol class="proc-list">
+  <li class="proc-item"><div class="proc-num">1</div><div class="proc-body"><b>Locate the user</b> in the Active Access table and click <em>Remove</em>.</div></li>
+  <li class="proc-item"><div class="proc-num">2</div><div class="proc-body"><b>Confirm.</b> The account is deactivated and all active sessions are immediately invalidated. The account record is retained in the audit trail.</div></li>
+</ol>
+
+<!-- 7.10 ─────────────────────────────────────────────────────── -->
+<h3 class="sub" id="s7-10">7.10 Password Management</h3>
+<ol class="proc-list">
+  <li class="proc-item"><div class="proc-num">1</div><div class="proc-body"><b>Navigate to <em>Security</em></b> in the top navigation bar.</div></li>
+  <li class="proc-item"><div class="proc-num">2</div><div class="proc-body"><b>Enter your current password, new password, and confirm the new password</b> (minimum 8 characters).</div></li>
+  <li class="proc-item"><div class="proc-num">3</div><div class="proc-body"><b>Click <em>Update Password</em>.</b> All other active sessions for the account are invalidated; the current session is retained.</div></li>
+</ol>
+
+<!-- ═══════════════════════════════════════════════════════════
+     8. PIPELINE STEPS — TECHNICAL DETAIL
+═══════════════════════════════════════════════════════════ -->
+<h2 class="sec" id="s8"><span class="sec-num">08</span> Pipeline Steps — Technical Detail</h2>
+<p>The pipeline is fully automated once a job is submitted. All steps execute sequentially on the server. For <em>N</em> sample pairs, the total step count is: <strong>2 + N + 1 + 5N + 2 + N + 1 = 7 + 7N</strong> steps.</p>
+
+<div class="flow-wrap">
+  <div class="flow-label">Pipeline Execution Flow</div>
+  <div class="flow-row">
+    <div class="flow-step phase-0">① Raw FastQC<br><small>+ MultiQC</small></div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step phase-1">② fastp Filtering<br><small>per sample</small></div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step phase-2">③ Host Removal<br><small>BWA + samtools</small></div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step phase-3">④ Clean FastQC<br><small>+ MultiQC</small></div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step phase-4">⑤ EMU Abundance<br><small>per sample</small></div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step phase-5">⑥ Reports &amp;<br>Organise</div>
+  </div>
+</div>
+
+<table class="data-table">
+  <thead>
+    <tr>
+      <th style="width:60px;">#</th>
+      <th>Phase</th>
+      <th>Step Name</th>
+      <th>Tool &amp; Key Parameters</th>
+      <th>Input</th>
+      <th>Output Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td rowspan="2"><strong>Phase 1<br>Raw QC</strong></td>
+      <td>Raw FastQC</td>
+      <td><code>fastqc -t 4</code></td>
+      <td>Raw <code>.fq.gz</code> files</td>
+      <td><code>qc_raw/fastqc/</code></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Raw MultiQC</td>
+      <td><code>multiqc</code></td>
+      <td>FastQC reports</td>
+      <td><code>multiqc_reports/raw/</code></td>
+    </tr>
+    <tr>
+      <td>3…N+2</td>
+      <td rowspan="2"><strong>Phase 2<br>Quality Filtering</strong></td>
+      <td>fastp filtering: <em>Sample</em></td>
+      <td><code>fastp -w 4</code>, paired-end, HTML+JSON</td>
+      <td>Raw <code>.fq.gz</code></td>
+      <td><code>fastp_out/</code> → <code>.fastq.gz</code></td>
+    </tr>
+    <tr>
+      <td>N+3</td>
+      <td>fastp comparison report</td>
+      <td>Python / openpyxl</td>
+      <td>fastp JSON (all samples)</td>
+      <td><code>reports/fastp_comparison.xlsx</code></td>
+    </tr>
+    <tr>
+      <td rowspan="5">N+4…<br>6N+3</td>
+      <td rowspan="5"><strong>Phase 3<br>Host Removal</strong><br><em>(5 substeps<br>per sample)</em></td>
+      <td>Host alignment: <em>Sample</em></td>
+      <td><code>bwa mem -t 4</code> → <code>samtools view -bS</code></td>
+      <td>fastp <code>.fastq.gz</code></td>
+      <td><code>host_bam/{sample}.bam</code></td>
+    </tr>
+    <tr>
+      <td>Host BAM sort: <em>Sample</em></td>
+      <td><code>samtools sort -@ 4</code></td>
+      <td>Unsorted BAM</td>
+      <td><code>host_bam/{sample}.sorted.bam</code></td>
+    </tr>
+    <tr>
+      <td>Host BAM index: <em>Sample</em></td>
+      <td><code>samtools index</code></td>
+      <td>Sorted BAM</td>
+      <td><code>host_bam/{sample}.sorted.bam.bai</code></td>
+    </tr>
+    <tr>
+      <td>Extract unmapped reads: <em>Sample</em></td>
+      <td><code>samtools view -f 4</code></td>
+      <td>Sorted BAM</td>
+      <td><code>host_bam/{sample}.unmapped.bam</code></td>
+    </tr>
+    <tr>
+      <td>Write host-removed FASTQ: <em>Sample</em></td>
+      <td><code>samtools fastq -@ 4</code></td>
+      <td>Unmapped BAM</td>
+      <td><code>host_removed/</code> → <code>.fastq.gz</code></td>
+    </tr>
+    <tr>
+      <td>6N+4</td>
+      <td rowspan="2"><strong>Phase 4<br>Clean QC</strong></td>
+      <td>Host-removed FastQC</td>
+      <td><code>fastqc -t 4</code></td>
+      <td>Host-removed <code>.fastq.gz</code></td>
+      <td><code>qc_clean/fastqc/</code></td>
+    </tr>
+    <tr>
+      <td>6N+5</td>
+      <td>Clean MultiQC report</td>
+      <td><code>multiqc</code></td>
+      <td>Clean FastQC reports</td>
+      <td><code>multiqc_reports/clean/</code></td>
+    </tr>
+    <tr>
+      <td>6N+6…<br>7N+5</td>
+      <td rowspan="2"><strong>Phase 5<br>Abundance</strong></td>
+      <td>EMU abundance: <em>Sample</em></td>
+      <td><code>emu abundance --type sr --min-abundance 0.0001 --keep-read-assignments --output-unclassified -t 4</code></td>
+      <td>Host-removed <code>.fastq.gz</code></td>
+      <td><code>emu_output/{sample}/</code></td>
+    </tr>
+    <tr>
+      <td>7N+6</td>
+      <td>EMU results report</td>
+      <td>Python / openpyxl</td>
+      <td>EMU TSV (all samples)</td>
+      <td><code>reports/emu_classification.xlsx</code></td>
+    </tr>
+    <tr>
+      <td>7N+7</td>
+      <td><strong>Phase 6<br>Finalise</strong></td>
+      <td>Organise result folders</td>
+      <td>Internal hard-link</td>
+      <td>All outputs</td>
+      <td><code>results/</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- ═══════════════════════════════════════════════════════════
+     9. OUTPUT FILES AND DIRECTORY STRUCTURE
+═══════════════════════════════════════════════════════════ -->
+<h2 class="sec" id="s9"><span class="sec-num">09</span> Output Files and Directory Structure</h2>
+<p>All job outputs are stored under <code>metagenomics_web/jobs/job_XXXXXX/results/</code> (where XXXXXX is the zero-padded Job ID).</p>
+<pre><span class="c-grey">job_000005/</span>
+<span class="c-grey">├── uploads/                          ← Raw .fq.gz files (not downloadable via UI)</span>
+└── results/
+    ├── <span class="c-yellow">SampleA_raw_fastqc/</span>             ← FastQC HTML + ZIP (raw reads)
+    ├── <span class="c-yellow">SampleA_clean_fastqc/</span>           ← FastQC HTML + ZIP (host-removed reads)
+    ├── <span class="c-yellow">SampleA_fastp/</span>                  ← HTML report · JSON · R1/R2 .fastq.gz
+    ├── <span class="c-yellow">SampleA_host_removed/</span>           ← Host-removed R1 + R2 .fastq.gz
+    ├── <span class="c-yellow">SampleA_host_bam/</span>               ← BAM · sorted BAM · BAI · unmapped BAM
+    ├── <span class="c-yellow">SampleA_emuresults/</span>             ← rel-abundance TSV · XLSX · EMU log
+    ├── <span class="c-green">multiqc/raw/</span>                    ← Aggregated raw MultiQC HTML
+    ├── <span class="c-green">multiqc/clean/</span>                  ← Aggregated clean MultiQC HTML
+    ├── <span class="c-green">reports/</span>
+    │   ├── fastp_comparison.xlsx       ← Before/after filtering comparison (all samples)
+    │   └── emu_classification.xlsx     ← Classified/unclassified summary (all samples)
+    ├── <span class="c-green">host_contamination/</span>
+    │   └── host_contamination.tsv      ← Per-sample host read percentage
+    └── <span class="c-green">pipeline_log/</span>
+        └── pipeline.log                ← Full timestamped execution log</pre>
+
+<table class="data-table">
+  <thead><tr><th>Folder / File</th><th>Content</th><th>Format</th></tr></thead>
+  <tbody>
+    <tr><td class="col-label">{sample}_raw_fastqc/</td><td>Quality metrics for raw reads prior to filtering</td><td>HTML, ZIP</td></tr>
+    <tr><td class="col-label">{sample}_clean_fastqc/</td><td>Quality metrics after host removal confirming clean reads</td><td>HTML, ZIP</td></tr>
+    <tr><td class="col-label">{sample}_fastp/</td><td>Filtering statistics and filtered paired reads (.fastq.gz)</td><td>HTML, JSON, FASTQ.GZ</td></tr>
+    <tr><td class="col-label">{sample}_host_removed/</td><td>Final microbial reads with human DNA removed — primary EMU input</td><td>FASTQ.GZ</td></tr>
+    <tr><td class="col-label">{sample}_host_bam/</td><td>Full alignment to GRCh38; unmapped BAM used for FASTQ extraction</td><td>BAM, BAI</td></tr>
+    <tr><td class="col-label">{sample}_emuresults/</td><td>Taxon-level relative abundance sorted by abundance descending; per-sample Excel with Abundance % column</td><td>TSV, XLSX, LOG</td></tr>
+    <tr><td class="col-label">multiqc/raw/ + clean/</td><td>Aggregated QC summaries across all samples at both stages</td><td>HTML</td></tr>
+    <tr><td class="col-label">reports/fastp_comparison.xlsx</td><td>Side-by-side before/after table: read count, read size, Q30, total data per sample</td><td>XLSX</td></tr>
+    <tr><td class="col-label">reports/emu_classification.xlsx</td><td>Per-sample classified, unclassified, total reads with classification percentage</td><td>XLSX</td></tr>
+    <tr><td class="col-label">host_contamination.tsv</td><td>Per-sample: total reads, host-mapped reads, % host contamination</td><td>TSV</td></tr>
+    <tr><td class="col-label">pipeline.log</td><td>Timestamped record of all commands, outputs, and errors — primary diagnostic resource</td><td>Plain text</td></tr>
+  </tbody>
+</table>
+
+<!-- ═══════════════════════════════════════════════════════════
+     10. LIBRARY KIT PERFORMANCE: IDT vs TWIST
+═══════════════════════════════════════════════════════════ -->
+<h2 class="sec" id="s10"><span class="sec-num">10</span> Library Kit Performance: IDT vs Twist</h2>
+<p>This laboratory uses two library preparation kits — <strong>IDT (Integrated DNA Technologies)</strong> and <strong>Twist Bioscience</strong> — for 16S metataxonomic sequencing. A consistent performance difference has been observed during pipeline execution both on the local command-line run and through the web platform: <strong>IDT library samples complete the full pipeline faster than Twist library samples</strong>.</p>
+
+<div class="compare-grid">
+  <div class="compare-card">
+    <div class="compare-card-head idt">IDT Library — Observed Characteristics</div>
+    <div class="compare-card-body">
+      <ul>
+        <li>Shorter total pipeline runtime per sample.</li>
+        <li>Typically produces lower raw read depth.</li>
+        <li>BWA alignment and EMU steps complete more quickly due to fewer input reads.</li>
+        <li>Suitable for standard endometrial and routine clinical samples.</li>
+        <li>Example: sample <code>DEEPAIDT_L00</code> — dominant taxon <em>Lactobacillus crispatus</em> at 75.7% relative abundance.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="compare-card">
+    <div class="compare-card-head twist">Twist Library — Observed Characteristics</div>
+    <div class="compare-card-body">
+      <ul>
+        <li>Longer total pipeline runtime per sample.</li>
+        <li>Typically produces higher raw read depth, increasing input to BWA and EMU.</li>
+        <li>Greater read depth may improve detection sensitivity for low-abundance taxa.</li>
+        <li>Consistent performance observed on both local machine runs and web platform runs.</li>
+        <li>Operators should account for longer ETA when scheduling Twist batch submissions.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="callout note">
+  <span class="callout-icon">📋</span>
+  <div class="callout-body">
+    <strong>Note for operators:</strong> The performance difference between IDT and Twist is a technical observation related to read depth and file size, not a quality deficiency in either kit. Both kits produce valid analytical results through this pipeline. Always record the library kit accurately in the <strong>Batch / Library</strong> field at job submission to enable inter-kit QC tracking.
+  </div>
+</div>
+
+<table class="data-table">
+  <thead><tr><th>Parameter</th><th>IDT Library</th><th>Twist Library</th></tr></thead>
+  <tbody>
+    <tr><td class="col-label">Pipeline runtime (single sample)</td><td>~15–40 min</td><td>~30–90 min</td></tr>
+    <tr><td class="col-label">Primary runtime driver</td><td>BWA alignment + EMU</td><td>BWA alignment + EMU</td></tr>
+    <tr><td class="col-label">Behaviour on local run</td><td>Same as web platform</td><td>Same as web platform</td></tr>
+    <tr><td class="col-label">Batch / Library field entry</td><td><code>IDT</code> or full kit name</td><td><code>Twist</code> or full kit name</td></tr>
+    <tr><td class="col-label">Result quality impact</td><td>No negative impact</td><td>No negative impact</td></tr>
+  </tbody>
+</table>
+
+<!-- ═══════════════════════════════════════════════════════════
+     11. QUALITY INDICATORS AND ACCEPTANCE CRITERIA
+═══════════════════════════════════════════════════════════ -->
+<h2 class="sec" id="s11"><span class="sec-num">11</span> Quality Indicators and Acceptance Criteria</h2>
+<div class="callout warning">
+  <span class="callout-icon">⚠</span>
+  <div class="callout-body">The thresholds below represent general guidance for 16S metataxonomic clinical samples. Laboratory-specific thresholds must be validated and documented separately for each specimen type and clinical indication.</div>
+</div>
+<table class="data-table">
+  <thead>
+    <tr>
+      <th>Quality Metric</th>
+      <th>Source File</th>
+      <th>Guideline Threshold</th>
+      <th>Action if Below Threshold</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="col-label">Q30 — raw reads</td>
+      <td>fastp_comparison.xlsx (Before column)</td>
+      <td>≥ 75%</td>
+      <td>Investigate sequencing run quality; consider re-sequencing.</td>
+    </tr>
+    <tr>
+      <td class="col-label">Q30 — filtered reads</td>
+      <td>fastp_comparison.xlsx (After column)</td>
+      <td>≥ 80%</td>
+      <td>Review fastp filtering; check library preparation.</td>
+    </tr>
+    <tr>
+      <td class="col-label">Read retention (fastp)</td>
+      <td>fastp JSON / fastp_comparison.xlsx</td>
+      <td>≥ 70% of raw reads retained</td>
+      <td>High adapter contamination or quality failure — repeat library preparation.</td>
+    </tr>
+    <tr>
+      <td class="col-label">Host contamination (%)</td>
+      <td>host_contamination.tsv</td>
+      <td>Specimen-dependent; validate expected range per tissue type</td>
+      <td>Unexpectedly high contamination may indicate extraction issues.</td>
+    </tr>
+    <tr>
+      <td class="col-label">EMU classified reads (%)</td>
+      <td>emu_classification.xlsx</td>
+      <td>≥ 50% of host-removed reads classified</td>
+      <td>Low classification rate: check EMU database, read length, amplicon target region.</td>
+    </tr>
+    <tr>
+      <td class="col-label">EMU minimum abundance filter</td>
+      <td>EMU rel-abundance TSV/XLSX</td>
+      <td>0.01% (hard filter applied by pipeline)</td>
+      <td>Taxa below this threshold are excluded from all reports.</td>
+    </tr>
+    <tr>
+      <td class="col-label">Pipeline completion status</td>
+      <td>Dashboard job status</td>
+      <td><span class="tag tag-green">completed</span></td>
+      <td>If <span class="tag tag-red">failed</span>, review the pipeline log to identify the failing step.</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- ═══════════════════════════════════════════════════════════
+     12. TROUBLESHOOTING
+═══════════════════════════════════════════════════════════ -->
+<h2 class="sec" id="s12"><span class="sec-num">12</span> Troubleshooting</h2>
+
+<div class="trouble-item">
+  <div class="trouble-q">Cannot access the website from a client workstation</div>
+  <div class="trouble-a">
+    <ol>
+      <li>Confirm the client workstation is connected to the laboratory LAN (<code>192.168.2.x</code> subnet).</li>
+      <li>Ping the server from the client: <code>ping 192.168.2.51</code> — if no response, check switch and server power.</li>
+      <li>On the server, check service status: <code>sudo systemctl status metagenomics.service</code>. If inactive: <code>sudo systemctl restart metagenomics.service</code>.</li>
+      <li>Verify port 8080 is listening: <code>ss -tlnp | grep 8080</code>.</li>
+      <li>If the server IP has changed, check the current IP with <code>ip addr show</code>, update the URL, and inform the Administrator to update documentation.</li>
+    </ol>
+  </div>
+</div>
+
+<div class="trouble-item">
+  <div class="trouble-q">File upload rejected — error message at submission</div>
+  <div class="trouble-a">
+    <ul>
+      <li><em>"Only .fastq.gz and .fq.gz files accepted"</em> — rename files to the correct extension.</li>
+      <li><em>"Files must be named with _R1/_R2 suffixes"</em> — rename files to include <code>_R1</code> or <code>_R2</code> before the extension.</li>
+      <li><em>"Every sample must include both R1 and R2"</em> — ensure both files of each pair are selected before submitting.</li>
+      <li><em>"Maximum 10 sample pairs"</em> — split into multiple submissions of ≤10 pairs each.</li>
+      <li><em>"Upload is too large"</em> — total exceeds 80 GB. Split into smaller batches.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="trouble-item">
+  <div class="trouble-q">A pipeline step has failed — status shows <span class="tag tag-red" style="font-weight:400;">failed</span></div>
+  <div class="trouble-a">
+    <ol>
+      <li>Click the failed job row to view the step list and identify the exact failing step.</li>
+      <li>Review the Pipeline Log for tool error output and exit codes.</li>
+      <li>Common causes by step:
+        <ul>
+          <li><strong>FastQC:</strong> Corrupted or empty input file. Verify source <code>.fq.gz</code> before re-upload.</li>
+          <li><strong>fastp:</strong> Unreadable files or insufficient disk space.</li>
+          <li><strong>Host alignment / BWA:</strong> Reference FASTA not found or not indexed. Confirm <code>Homo_sapiens_assembly38.fasta</code> and its BWA index files are present and intact.</li>
+          <li><strong>EMU:</strong> EMU database path incorrect or files missing. Verify <code>emu_db_mar2026</code> directory is intact.</li>
+          <li><strong>Any step (exit code ≠ 0):</strong> Tool not on PATH — confirm Miniconda environment is active and all tools are installed.</li>
+        </ul>
+      </li>
+      <li>After resolving the root cause, delete the failed job and re-submit.</li>
+    </ol>
+  </div>
+</div>
+
+<div class="trouble-item">
+  <div class="trouble-q">Job is stuck — the same step has been running for an unusually long time</div>
+  <div class="trouble-a">
+    <ol>
+      <li>Review the pipeline log — if it has not been updated for &gt;30 minutes, the tool may have stalled.</li>
+      <li>Check server resource usage on the server terminal: <code>top</code> or <code>htop</code>.</li>
+      <li>If BWA MEM is stalling: confirm the reference genome is fully indexed (<code>bwa index</code> must have been run prior to first use).</li>
+      <li>Use the <strong>Stop</strong> button to terminate the job cleanly, then delete and re-submit.</li>
+    </ol>
+  </div>
+</div>
+
+<div class="trouble-item">
+  <div class="trouble-q">Default admin credentials have not been changed since installation</div>
+  <div class="trouble-a">
+    This is a security risk. Immediately log in with <code>admin / admin123</code>, go to <strong>Security</strong>, and set a strong password. For a clean production setup, delete <code>metagenomics_web/data/pipeline.db</code> and restart the service with environment variables:
+    <pre style="margin-top:8px;">PIPELINE_ADMIN_USER=admin PIPELINE_ADMIN_PASSWORD='StrongP@ssw0rd!' python3 server.py</pre>
+  </div>
+</div>
+
+<div class="trouble-item">
+  <div class="trouble-q">No results visible in the Results tab after job completion</div>
+  <div class="trouble-a">
+    Results are organised into the <code>results/</code> subfolder only after all pipeline steps complete successfully. If the job completed but the Results tab shows nothing, check that the job directory contains a <code>results/</code> folder on the server. Contact the Administrator if the directory is missing or empty.
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     13. REFERENCES
+═══════════════════════════════════════════════════════════ -->
+<h2 class="sec" id="s13"><span class="sec-num">13</span> References</h2>
+<ol style="line-height:2.2; font-size:10pt;">
+  <li>Andrews S. FastQC: A Quality Control Tool for High Throughput Sequence Data. Babraham Institute. <em>https://www.bioinformatics.babraham.ac.uk/projects/fastqc/</em></li>
+  <li>Chen S, Zhou Y, Chen Y, Gu J. fastp: an ultra-fast all-in-one FASTQ preprocessor. <em>Bioinformatics.</em> 2018;34(17):i884–i890. doi:10.1093/bioinformatics/bty560</li>
+  <li>Li H, Durbin R. Fast and accurate short read alignment with Burrows-Wheeler Aligner. <em>Bioinformatics.</em> 2009;25(14):1754–1760. doi:10.1093/bioinformatics/btp324</li>
+  <li>Li H, Handsaker B, Wysoker A, et al. The Sequence Alignment/Map format and SAMtools. <em>Bioinformatics.</em> 2009;25(16):2078–2079. doi:10.1093/bioinformatics/btp352</li>
+  <li>Ewels P, Magnusson M, Lundin S, Käller M. MultiQC: Summarize analysis results for multiple tools and samples in a single report. <em>Bioinformatics.</em> 2016;32(19):3047–3048. doi:10.1093/bioinformatics/btw354</li>
+  <li>Curry KD, Wang Q, Nute MG, et al. Emu: species-level microbial community profiling of full-length 16S rRNA Oxford Nanopore sequencing data. <em>Nature Methods.</em> 2022;19(7):845–853. doi:10.1038/s41592-022-01520-4</li>
+  <li>Genome Reference Consortium. GRCh38/hg38 Human Reference Genome. NCBI Assembly: GCA_000001405.15.</li>
+  <li>CLSI. Validation of Nucleic Acid Sequencing for Infectious Disease Detection. 2nd ed. CLSI MM09-A2. Wayne, PA: CLSI; 2014.</li>
+</ol>
+
+<!-- ═══════════════════════════════════════════════════════════
+     14. DOCUMENT REVISION HISTORY
+═══════════════════════════════════════════════════════════ -->
+<h2 class="sec" id="s14"><span class="sec-num">14</span> Document Revision History</h2>
+<p class="table-note">All changes to this document must be recorded below. The document must be re-reviewed and re-approved by the Team Lead and Head of Clinical Genetics following any substantive revision.</p>
+<table class="data-table">
+  <thead>
+    <tr>
+      <th style="width:70px;">Version</th>
+      <th style="width:110px;">Date</th>
+      <th style="width:160px;">Author</th>
+      <th>Summary of Changes</th>
+      <th style="width:130px;">Approved By</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1.0</td>
+      <td>2026-05-16</td>
+      <td>Anderson Metagenomics Team</td>
+      <td>Initial SOP release. Platform features documented: user authentication, job submission, pipeline monitoring (stop/cancel), results review and download, job archival and deletion, user management, password management. Pipeline: FastQC → fastp → BWA/samtools host removal → MultiQC → EMU abundance. Outputs: fastp comparison Excel, EMU classification Excel, host contamination TSV, pipeline log. File naming convention: raw input <code>.fq.gz</code>, processed outputs <code>.fastq.gz</code>. IDT vs Twist library performance observations documented (Section 10).</td>
+      <td>Dr. Sachin Honguntikar</td>
+    </tr>
+    <tr><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td></tr>
+  </tbody>
+</table>
+
+</div><!-- /page-body -->
+
+<!-- FOOTER -->
+<div class="doc-footer">
+  <span><strong>SOP-META-001</strong> &nbsp;|&nbsp; Version 1.0 &nbsp;|&nbsp; Effective 2026-05-16 &nbsp;|&nbsp; Next Review 2027-05-16</span>
+  <span>Anderson Clinical Metataxonomic Pipeline &nbsp;|&nbsp; <strong>CONFIDENTIAL — Internal Use Only</strong></span>
+</div>
+
+</div><!-- /page -->
+</body>
+</html>

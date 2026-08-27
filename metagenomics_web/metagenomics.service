@@ -1,0 +1,17 @@
+[Unit]
+Description=Anderson Clinical Metataxonomic Pipeline Web Server
+After=network.target
+
+[Service]
+Type=simple
+User=biogenetics
+WorkingDirectory=/home/biogenetics/Documents/metagenomics_pipeline/metagenomics_web
+ExecStart=/home/biogenetics/anaconda3/bin/python3 server.py
+Restart=always
+RestartSec=5
+KillSignal=SIGTERM
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,871 @@
+tax_id	abundance	species	genus	family	order	class	phylum	clade	superkingdom	subspecies	species subgroup	species group
+47770	0.07568021503957534	Lactobacillus crispatus	Lactobacillus	Lactobacillaceae	Lactobacillales	Bacilli	Bacillota					
+33987	0.0051563286103192335	Exiguobacterium aurantiacum	Exiguobacterium		Bacillales	Bacilli	Bacillota					
+1546155	0.0003241596161950144	Tepidisphaera mucosa	Tepidisphaera	Tepidisphaeraceae	Tepidisphaerales	Phycisphaerae	Planctomycetota	PVC group				
+384621	0.00028051920186179027	Exiguobacterium himgiriensis	Exiguobacterium		Bacillales	Bacilli	Bacillota					
+1233475	0.0001620798080975072	Labrys soli	Labrys	Xanthobacteraceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+1587	0.006140300577057031	Lactobacillus helveticus	Lactobacillus	Lactobacillaceae	Lactobacillales	Bacilli	Bacillota					
+756892	0.03336834795067648	Acinetobacter indicus	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+225991	0.0012786777580422665	Comamonas aquatica	Comamonas	Comamonadaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+1926872	0.00024487243807430137	Ramlibacter monticola	Ramlibacter	Comamonadaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+396015	0.06729311061868626	Rothia terrae	Rothia	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2968969	0.009588181937572599	Stutzerimonas frequens	Stutzerimonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					Stutzerimonas stutzeri group
+1747	0.005786249149081007	Cutibacterium acnes	Cutibacterium	Propionibacteriaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+316	0.044126848208985096	Stutzerimonas stutzeri	Stutzerimonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota				Stutzerimonas stutzeri subgroup	Stutzerimonas stutzeri group
+2810516	0.006501068533596945	Rothia sp. ZJ932	Rothia	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+37923	0.14047735049218887	Rothia kristinae	Rothia	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1280	0.004062262824152407	Staphylococcus aureus	Staphylococcus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					
+71999	0.007340644035272689	Kocuria palustris	Kocuria	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1604	0.002502184679480729	Lactobacillus amylovorus	Lactobacillus	Lactobacillaceae	Lactobacillales	Bacilli	Bacillota					
+2798801	0.00021070375052675939	Devosia sediminis	Devosia	Devosiaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+360911	0.0021709689794989014	Exiguobacterium sp. AT1b	Exiguobacterium		Bacillales	Bacilli	Bacillota					
+147802	0.03824918753846861	Lactobacillus iners	Lactobacillus	Lactobacillaceae	Lactobacillales	Bacilli	Bacillota					
+67304	0.0010108561572085993	Streptomyces griseorubiginosus	Streptomyces	Streptomycetaceae	Kitasatosporales	Actinomycetes	Actinomycetota					
+39485	0.00037397730685739095	Lachnospira eligens	Lachnospira	Lachnospiraceae	Lachnospirales	Clostridia	Bacillota					
+28901	0.003256585648122738	Salmonella enterica	Salmonella	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					
+1463165	0.0006807144103910863	Klebsiella quasipneumoniae	Klebsiella	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					Klebsiella pneumoniae complex
+1579	0.0053120639315417635	Lactobacillus acidophilus	Lactobacillus	Lactobacillaceae	Lactobacillales	Bacilli	Bacillota					
+70346	0.0025475057753578056	Acinetobacter variabilis	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+28090	0.002883473505644283	Acinetobacter lwoffii	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+654	0.006627040434489397	Aeromonas veronii	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+1837344	0.0018468859476359976	Propioniciclava sinopodophylli	Propioniciclava	Propionibacteriaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+3002903	0.0009076475443623713	Pseudomonas huanghezhanensis	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+45851	0.0004376154818632695	Eshraghiella crossota	Eshraghiella	Lachnospiraceae	Lachnospirales	Clostridia	Bacillota					
+388357	0.0011356182133166763	Kocuria turfanensis	Kocuria	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2491866	0.001222117932902475	Paracoccus haematequi	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+2518370	0.0005348633662355873	Nocardioides euryhalodurans	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+48296	0.0004376154818632695	Acinetobacter pittii	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					Acinetobacter calcoaceticus/baumannii complex
+111143	0.001974849744392	Alishewanella fetalis	Alishewanella	Alteromonadaceae	Alteromonadales	Gammaproteobacteria	Pseudomonadota					
+1324766	0.001892174101875472	Rothia endophytica	Rothia	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+578216	0.001977441247332825	Rothia marina	Rothia	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+3017361	0.000988686829394794	Corynebacterium sp. SCR221107	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+1069963	0.00048623942429252165	Janibacter alkaliphilus	Janibacter	Intrasporangiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+687525	0.0003241596161950144	Rubellimicrobium roseum	Rubellimicrobium	Roseobacteraceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+490979	0.0029471954372410373	Rubellimicrobium aerolatum	Rubellimicrobium	Roseobacteraceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+45972	0.004836282277367109	Staphylococcus pasteuri	Staphylococcus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					
+1235591	0.0003079516353852637	Pseudorhodoplanes sinuspersici	Pseudorhodoplanes		Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+74829	0.004559010760713763	Stutzerimonas balearica	Stutzerimonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					Stutzerimonas stutzeri group
+2017486	0.000291743654575513	Nocardioides sp. S5	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+1758689	0.0008894778587344701	Serinicoccus hydrothermalis	Serinicoccus	Ornithinimicrobiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1292	0.011009238495121977	Staphylococcus warneri	Staphylococcus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					
+553384	0.0014554453621202772	Alishewanella agri	Alishewanella	Alteromonadaceae	Alteromonadales	Gammaproteobacteria	Pseudomonadota					
+470	0.010317526958584922	Acinetobacter baumannii	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					Acinetobacter calcoaceticus/baumannii complex
+298708	0.0008266070212972868	Sphingomonas kaistensis	Sphingomonas	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+3231720	0.0004340560752108879	Acinetobacter sp. FL	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+2579942	0.0005348633667217738	Dyadobacter flavalbus	Dyadobacter	Spirosomataceae	Cytophagales	Cytophagia	Bacteroidota	FCB group				
+53374	0.0004700314434827709	Corynebacterium coyleae	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+2728836	0.0018967673156909425	Azohydromonas caseinilytica	Azohydromonas	Sphaerotilaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+656	0.00019449576971700865	Aeromonas allosaccharophila	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+1542435	0.0016532140425945736	Nocardioides solisilvae	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+220688	0.0005024474051022723	Neobacillus soli	Neobacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+861299	0.0005186553859120231	Gemmatirosa kalamazoonensis	Gemmatirosa	Gemmatimonadaceae	Gemmatimonadales	Gemmatimonadia	Gemmatimonadota	FCB group				
+1720260	0.0004376154818632695	Thalassiella azotivora	Thalassiella	Kineosporiaceae	Kineosporiales	Actinomycetes	Actinomycetota					
+43263	0.002011457938372275	Aquipseudomonas alcaligenes	Aquipseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+38502	0.0004376154818632695	Blastococcus aggregatus	Blastococcus	Geodermatophilaceae	Geodermatophilales	Actinomycetes	Actinomycetota					
+558165	0.001531801886159277	Chryseomicrobium amylolyticum	Chryseomicrobium	Caryophanaceae	Bacillales	Bacilli	Bacillota					
+1354	0.0030146844306136347	Enterococcus hirae	Enterococcus	Enterococcaceae	Lactobacillales	Bacilli	Bacillota					
+150055	0.0002618095479044319	Streptococcus lutetiensis	Streptococcus	Streptococcaceae	Lactobacillales	Bacilli	Bacillota					
+1705	0.0004700314434827709	Corynebacterium stationis	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+1541174	0.0003241596161950144	Brachybacterium hainanense	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+108980	0.00027553567376576224	Acinetobacter ursingii	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+3116594	0.0023318380446038733	Chryseobacterium sp. CP-77	Chryseobacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+2745482	0.0004376154818632695	Pseudomonas kermanshahensis	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+1886785	0.002560860967940614	Massilia agri	Massilia	Oxalobacteraceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+287	0.004535682218618618	Pseudomonas aeruginosa	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					Pseudomonas aeruginosa group
+1815556	0.001832433899205001	Paracoccus fontiphilus	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+1908690	0.0004700314434827709	Fimbriiglobus ruber	Fimbriiglobus	Gemmataceae	Gemmatales	Planctomycetia	Planctomycetota	PVC group				
+2528244	0.0015576136136719791	Paracoccus subflavus	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+46680	0.0004140994558456257	Pseudomonas nitroreducens	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota				Pseudomonas nitroreducens/multiresinivorans group	Pseudomonas aeruginosa group
+34004	0.000771773909956159	Paracoccus aminovorans	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+57001	0.00019449576971700865	Amaricoccus macauensis	Amaricoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+1392	0.0012299427332915305	Bacillus anthracis	Bacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					Bacillus cereus group
+33038	0.0056241101123297825	Mediterraneibacter gnavus	Mediterraneibacter	Lachnospiraceae	Lachnospirales	Clostridia	Bacillota					
+2026186	0.0004718952517322954	Bacillus paranthracis	Bacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					Bacillus cereus group
+2759166	0.000405199520243768	Aquipseudomonas ullengensis	Aquipseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+1671577	0.00027820177266747536	Ornithinimicrobium algicola	Ornithinimicrobium	Ornithinimicrobiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1903186	0.00017838227047420975	Brachybacterium sp. P6-10-X1	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+3043332	0.00017828778890725794	Mesobacillus sp. AQ2	Mesobacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+2775081	0.0011454237826585719	Propioniciclava soli	Propioniciclava	Propionibacteriaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+1776741	0.00027553567333154236	Acinetobacter proteolyticus	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+1979527	0.0002917436548932467	Corynebacterium kefirresidentii	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+328412	0.0003565755778145159	Pseudaeromonas sharmana	Pseudaeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+3076087	0.0005737639747511351	Moraxella sp. DOX410	Moraxella	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+1134687	0.0005513016489064693	Klebsiella michiganensis	Klebsiella	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					
+1017354	0.004294771294638712	Rubrobacter bracarensis	Rubrobacter	Rubrobacteraceae	Rubrobacterales	Rubrobacteria	Actinomycetota					
+261392	0.0004542130215819003	Treponema porcinum	Treponema	Treponemataceae	Spirochaetales	Spirochaetia	Spirochaetota					
+574650	0.0004062952281688356	Micrococcus terreus	Micrococcus	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2220096	0.000696943174819281	Indioceanicola profundi	Indioceanicola	Azospirillaceae	Rhodospirillales	Alphaproteobacteria	Pseudomonadota					
+40216	0.0032899572838033914	Acinetobacter radioresistens	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+165179	0.000875230963726539	Segatella copri	Segatella	Prevotellaceae	Bacteroidales	Bacteroidia	Bacteroidota	FCB group				
+1352	0.0016207980809750716	Enterococcus faecium	Enterococcus	Enterococcaceae	Lactobacillales	Bacilli	Bacillota					
+1774958	0.000696943174819281	Rheinheimera marina	Rheinheimera	Chromatiaceae	Chromatiales	Gammaproteobacteria	Pseudomonadota					
+3142261	0.0005839599674069265	Micrococcus sp. 2A	Micrococcus	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+384677	0.0009724788485850433	Ornithinimicrobium pekingense	Ornithinimicrobium	Ornithinimicrobiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1929416	0.00451984867763095	Kocuria salina	Kocuria	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1783499	0.0003889915394340173	Rufibacter ruber	Rufibacter	Hymenobacteraceae	Cytophagales	Cytophagia	Bacteroidota	FCB group				
+102227	0.00017926167460955269	Pseudonocardia kongjuensis	Pseudonocardia	Pseudonocardiaceae	Pseudonocardiales	Actinomycetes	Actinomycetota					
+1812262	0.0005123225777780892	Rothia aerolata	Rothia	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+566027	0.0010812059172726556	Micrococcus yunnanensis	Micrococcus	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+307643	0.0021598004680783013	Exiguobacterium profundum	Exiguobacterium		Bacillales	Bacilli	Bacillota					
+2109647	0.0022368617320911435	Rothia nasisuis	Rothia	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+34062	0.0038185987633155114	Faucicola osloensis	Faucicola	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+445220	0.0003241596161950144	Reyranella massiliensis	Reyranella	Reyranellaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+1396	0.0020747725353117232	Bacillus cereus	Bacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					Bacillus cereus group
+3231511	0.0015900837273181338	Chryseobacterium sp. KCF3-3	Chryseobacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+2057	0.001360877723041577	Sphaerobacter thermophilus	Sphaerobacter	Sphaerobacteraceae	Sphaerobacterales	Thermomicrobia	Thermomicrobiota					
+3074378	0.0013293046173000825	Corynebacterium sp. Z-1	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+2761047	0.000291743654575513	Janibacter sp. YB324	Janibacter	Intrasporangiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1441723	0.0014335288929174868	Chryseomicrobium aureum	Chryseomicrobium	Caryophanaceae	Bacillales	Bacilli	Bacillota					
+1908523	0.0002269117313365101	Novosphingobium ovatum	Novosphingobium	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+1304	0.0003241597397837785	Streptococcus salivarius	Streptococcus	Streptococcaceae	Lactobacillales	Bacilli	Bacillota					
+1270	0.0058951559205595964	Micrococcus luteus	Micrococcus	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2588938	0.00019449576971700865	Nocardioides caldifontis	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+1804989	0.0007131511556290318	Pseudonocardia profundimaris	Pseudonocardia	Pseudonocardiaceae	Pseudonocardiales	Actinomycetes	Actinomycetota					
+384602	0.0014911342344970664	Micrococcus flavus	Micrococcus	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+38284	0.0002772420429522579	Corynebacterium accolens	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+1776857	0.0006807351940095302	Nocardioides zeicaulis	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+632935	0.00044141344410160546	Paracoccus niistensis	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+2913503	0.0026789496500859867	Corynebacterium marquesiae	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+227945	0.0025190337635364185	Lactobacillus ultunensis	Lactobacillus	Lactobacillaceae	Lactobacillales	Bacilli	Bacillota					
+714549	0.00022700736094884974	Hydrotalea flava	Hydrotalea	Chitinophagaceae	Chitinophagales	Chitinophagia	Bacteroidota	FCB group				
+2806261	0.000405199520243768	Janibacter endophyticus	Janibacter	Intrasporangiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+376733	0.002366365198223605	Paracoccus halophilus	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+1778667	0.0004700314434827709	Azohydromonas ureilytica	Azohydromonas	Sphaerotilaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+562	0.015252963618986672	Escherichia coli	Escherichia	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					
+1263728	0.0002111604838977182	Paracoccus sp. TOH	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+138336	0.0005348633667217738	Blastococcus saxobsidens	Blastococcus	Geodermatophilaceae	Geodermatophilales	Actinomycetes	Actinomycetota					
+1078471	0.0009166638051277614	Serinicoccus profundi	Serinicoccus	Ornithinimicrobiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+319054	0.0009192834243889383	Janibacter anophelis	Janibacter	Intrasporangiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2778066	0.00021070375052675939	Aeromonas sp. FDAARGOS 1417	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+144191	0.00019449576971700865	Methylorubrum suomiense	Methylorubrum	Methylobacteriaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+1461025	0.000291743654575513	Kocuria coralli	Kocuria	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+573	0.0037100221774107006	Klebsiella pneumoniae	Klebsiella	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					Klebsiella pneumoniae complex
+1002870	0.0007420293408656394	Gaiella occulta	Gaiella	Gaiellaceae	Gaiellales	Thermoleophilia	Actinomycetota					
+1149133	0.00016264681158042972	Metapseudomonas furukawaii	Metapseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+109790	0.0010052369431888353	Lactobacillus jensenii	Lactobacillus	Lactobacillaceae	Lactobacillales	Bacilli	Bacillota					
+52242	0.0038142075975815494	Lactobacillus gallinarum	Lactobacillus	Lactobacillaceae	Lactobacillales	Bacilli	Bacillota					
+645	0.0006190937887035706	Aeromonas salmonicida	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+2045452	0.00025932769295601153	Nocardioides houyundeii	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2773426	0.000696943174819281	Nocardioides malaquae	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2934161	0.00016316963003664065	Ornithinimicrobium cryptoxanthini	Ornithinimicrobium	Ornithinimicrobiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+889	0.0003241596161950144	Paucidesulfovibrio longus	Paucidesulfovibrio	Desulfovibrionaceae	Desulfovibrionales	Desulfovibrionia	Thermodesulfobacteriota					
+1176259	0.0008167515098846177	Pseudomonas songnenensis	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+2590212	0.0031196356471993683	Azohydromonas aeria	Azohydromonas	Sphaerotilaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+262209	0.0010859347142532984	Janibacter melonis	Janibacter	Intrasporangiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+391953	0.0003403675970047651	Aquincola tertiaricarbonis	Aquincola	Sphaerotilaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+1530044	0.002804151768659834	Pseudonocardia soli	Pseudonocardia	Pseudonocardiaceae	Pseudonocardiales	Actinomycetes	Actinomycetota					
+2760307	0.001969657834602172	Paracoccus sp. MC1862	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+283923	0.00024311971214626083	Pseudoxanthomonas kaohsiungensis	Pseudoxanthomonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+1402860	0.00024311971214626083	[Bacillus] enclensis	Rossellomorea	Bacillaceae	Bacillales	Bacilli	Bacillota					
+1686286	0.00024311971214626083	Corynebacterium phoceense	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+545533	0.002051205633409376	Alishewanella jeotgali	Alishewanella	Alteromonadaceae	Alteromonadales	Gammaproteobacteria	Pseudomonadota					
+2895565	0.00027553567376576224	Nocardioides sp. B-3	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+65741	0.001183333791934892	Pseudomonas knackmussii	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+2970464	0.0003889915394340173	Massilia sp. H6	Massilia	Oxalobacteraceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+573739	0.00019449576971700865	Oxalicibacterium horti	Oxalicibacterium	Oxalobacteraceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+1273	0.0008266070212972868	Micrococcus lylae	Micrococcus	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1879050	0.0002759091392853912	Acinetobacter wuhouensis	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+1399	0.0005098815443563457	Cytobacillus firmus	Cytobacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+285983	0.00024311971214626083	Mesobacillus subterraneus	Mesobacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+1351	0.0002593564479769673	Enterococcus faecalis	Enterococcus	Enterococcaceae	Lactobacillales	Bacilli	Bacillota					
+663609	0.0008266070212972868	Actinomycetospora cinnamomea	Actinomycetospora	Pseudonocardiaceae	Pseudonocardiales	Actinomycetes	Actinomycetota					
+1608957	0.0003079516353855761	Euzebya pacifica	Euzebya	Euzebyaceae	Euzebyales	Nitriliruptoria	Actinomycetota					
+340146	0.0033847411508538174	Exiguobacterium mexicanum	Exiguobacterium		Bacillales	Bacilli	Bacillota					
+3400182	0.0007549527783325863	Nocardioides sp. T5	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2487072	0.000583487309151026	Epilithonimonas vandammei	Epilithonimonas	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+162028	0.0028294994515098053	Haliangium tepidum	Haliangium	Kofleriaceae	Haliangiales		Myxococcota					
+202956	0.0013035058448646042	Acinetobacter towneri	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+196024	0.00025932769295601153	Aeromonas dhakensis	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+2705472	0.0009238549061557911	Pseudomonas sp. MTM4	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+3022791	0.0006957560603874587	Stutzerimonas decontaminans	Stutzerimonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+253	0.0013180300491335889	Chryseobacterium indologenes	Chryseobacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+250	0.00045677802813417004	Chryseobacterium gleum	Chryseobacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+1584	0.0016261612148437523	Lactobacillus delbrueckii	Lactobacillus	Lactobacillaceae	Lactobacillales	Bacilli	Bacillota					
+252231	0.0010680483078179884	Nocardioides aestuarii	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2340821	0.00020675108547854818	Nocardioides ferulae	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+42253	0.0005996952899607767	Nitrospira moscoviensis	Nitrospira	Nitrospiraceae	Nitrospirales	Nitrospiria	Nitrospirota					
+1655419	0.00017828778890725794	Rhabdobacter roseus	Rhabdobacter	Cytophagaceae	Cytophagales	Cytophagia	Bacteroidota	FCB group				
+1915382	0.00042970800279683964	Paracoccus aerius	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+2740529	0.000810399040487536	Microvirga terrae	Microvirga	Methylobacteriaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+2763317	0.0008428150021049323	Agrilutibacter solisilvae	Agrilutibacter	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+2559601	0.0002983741921816353	Cognatiluteimonas lumbrici	Cognatiluteimonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+549	0.00024311971214626083	Pantoea agglomerans	Pantoea	Erwiniaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					Pantoea agglomerans group
+2872154	0.0007993786631656695	Nocardioides coralli	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+40214	0.003032257914867634	Acinetobacter johnsonii	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+3064531	0.0005348633667217738	Paracoccus actinidiae	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+582	0.00021074043541885001	Morganella morganii	Morganella	Morganellaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					
+401976	0.001425157336982809	Pseudonocardia endophytica	Pseudonocardia	Pseudonocardiaceae	Pseudonocardiales	Actinomycetes	Actinomycetota					
+1176249	0.00031381035796813173	Kocuria dechangensis	Kocuria	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1272	0.00024308797035775821	Kocuria varians	Kocuria	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2004710	0.0003241596161950144	Cloacibacterium caeni	Cloacibacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+3233381	0.0003565755778145159	Ruminococcus sp. JL13D9	Ruminococcus	Oscillospiraceae	Eubacteriales	Clostridia	Bacillota					
+871742	0.00025932769295601153	Pseudoduganella flava	Pseudoduganella	Oxalobacteraceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+167964	0.000291743654575513	Anaerolinea thermophila	Anaerolinea	Anaerolineaceae	Anaerolineales	Anaerolineae	Chloroflexota					
+2508882	0.0005416340572457066	Ornithinimicrobium sufpigmenti	Ornithinimicrobium	Ornithinimicrobiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1275	0.0010454028042136082	Kocuria rosea	Kocuria	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+3074145	0.0018851642681848942	Chryseobacterium sp. SG20098	Chryseobacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+2976818	0.00027553567376576224	Cloacibacterium sp. TD35	Cloacibacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+281375	0.002107037505266227	Acinetobacter marinus	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+519977	0.0003403675970047651	Robertmurraya korlensis	Robertmurraya	Bacillaceae	Bacillales	Bacilli	Bacillota					
+2594913	0.0007287766039189504	Corynebacterium sanguinis	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+203192	0.0021290249374024284	Stutzerimonas chloritidismutans	Stutzerimonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota				Stutzerimonas stutzeri subgroup	Stutzerimonas stutzeri group
+644	0.002078521005411967	Aeromonas hydrophila	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+1290	0.0017066397438797096	Staphylococcus hominis	Staphylococcus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					
+2653852	0.00024311971214626083	Rubrobacter marinus	Rubrobacter	Rubrobacteraceae	Rubrobacterales	Rubrobacteria	Actinomycetota					
+746033	0.0016532140425945736	Piscicoccus intestinalis	Piscicoccus	Dermatophilaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1631743	0.0008428150021070375	Brevibacterium ihuae	Brevibacterium	Brevibacteriaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1701090	0.0003241596161950144	Gordonia hongkongensis	Gordonia	Gordoniaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+1549646	0.0014081952914430022	Nocardioides echinoideorum	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+29378	0.0011993905799215533	Staphylococcus arlettae	Staphylococcus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					
+1639882	0.0020097896204090892	Longimicrobium terrae	Longimicrobium	Longimicrobiaceae	Longimicrobiales	Longimicrobiia	Gemmatimonadota	FCB group				
+1571208	0.00035731429291934336	Paracoccus speluncae	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+1343895	0.0005510713475315245	Pontibacter ruber	Pontibacter	Hymenobacteraceae	Cytophagales	Cytophagia	Bacteroidota	FCB group				
+85336	0.0008523222393991762	Rothia nasimurium	Rothia	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+314722	0.001280430483970307	Pseudoxanthomonas suwonensis	Pseudoxanthomonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+3144843	0.0002269117313365101	Blastococcus sp. HT6-30	Blastococcus	Geodermatophilaceae	Geodermatophilales	Actinomycetes	Actinomycetota					
+499555	0.00025932769295601153	Dietzia timorensis	Dietzia	Dietziaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+694315	0.003977852488585497	Kofleria flava	Kofleria	Kofleriaceae	Haliangiales		Myxococcota					
+1156576	0.00024311971214626083	Marinococcus tarijensis	Marinococcus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+446860	0.005784893076919374	Kocuria flava	Kocuria	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2998559	0.0018462910437135084	Stutzerimonas sp. R40042	Stutzerimonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+2714355	0.00017876019030509458	Vescimonas coprocola	Vescimonas	Oscillospiraceae	Eubacteriales	Clostridia	Bacillota					
+1774216	0.000810399040487536	Nocardioides rotundus	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+219301	0.00017828778890725794	Brachybacterium muris	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+661979	0.0005583245268995543	Brachybacterium squillarum	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+2722752	0.0003727835586242666	Iamia sp. SCSIO 61187	Iamia	Iamiaceae	Acidimicrobiales	Acidimicrobiia	Actinomycetota					
+1476871	0.0004538234626730202	Nocardioides nanhaiensis	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+375061	0.00017828778890725794	Arenimonas donghaensis	Arenimonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+282060	0.0011831825991118026	Ornithinimicrobium kibberense	Ornithinimicrobium	Ornithinimicrobiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+573741	0.0002269117313365101	Oxalicibacterium faecigallinarum	Oxalicibacterium	Oxalobacteraceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+1387297	0.0006645272131997796	Falsiporphyromonas endometrii	Falsiporphyromonas	Porphyromonadaceae	Bacteroidales	Bacteroidia	Bacteroidota	FCB group				
+2594882	0.0003543213044354531	Mediterraneibacter catenae	Mediterraneibacter	Lachnospiraceae	Lachnospirales	Clostridia	Bacillota					
+913948	0.00025932769295601153	Kribbella endophytica	Kribbella	Kribbellaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+190195	0.00027553567376576224	Kribbella antibiotica	Kribbella	Kribbellaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+993416	0.0003727835586242666	Micrococcus cohnii	Micrococcus	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1736139	0.0014100943304483128	Kocuria subflava	Kocuria	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+3149047	0.0005024474664780713	Moraxella sp. K23	Moraxella	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+2675060	0.00019449576971700865	Lysobacter xanthus	Lysobacter	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+1226757	0.00025932769295601153	Streptomyces rapamycinicus	Streptomyces	Streptomycetaceae	Kitasatosporales	Actinomycetes	Actinomycetota					Streptomyces violaceusniger group
+273528	0.0013937957983907023	Exiguobacterium marinum	Exiguobacterium		Bacillales	Bacilli	Bacillota					
+2219225	0.0001620798080975072	Pseudomonas asiatica	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+405770	0.0013128464455898084	Rothia halotolerans	Rothia	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2725477	0.0008657184444805788	Pseudomonas tohonis	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+40561	0.00017828778890725794	Zoogloea resiniphila	Zoogloea	Zoogloeaceae	Rhodocyclales	Betaproteobacteria	Pseudomonadota					
+2782351	0.0003079516353852637	Chryseosolibacter indicum	Chryseosolibacter	Chryseotaleaceae	Cytophagales	Cytophagia	Bacteroidota	FCB group				
+455343	0.00337126000842815	Micrococcus endophyticus	Micrococcus	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+693023	0.0003565755778145159	Muricoccus pecuniae	Muricoccus	Roseomonadaceae	Acetobacterales	Alphaproteobacteria	Pseudomonadota					
+760117	0.001169040402409694	Massilia consociata	Massilia	Oxalobacteraceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+1128671	0.0005638930933500255	Microvirga arabica	Microvirga	Methylobacteriaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+33907	0.0007293591364387824	Pseudonocardia alni	Pseudonocardia	Pseudonocardiaceae	Pseudonocardiales	Actinomycetes	Actinomycetota					
+1643322	0.0002269117313365101	Nocardioides ungokensis	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+108981	0.0024278466684607113	Acinetobacter schindleri	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+349221	0.0003079516353852637	Micavibrio aeruginosavorus	Micavibrio	Pseudobdellovibrionaceae	Bdellovibrionales	Bdellovibrionia	Bdellovibrionota					
+2485125	0.0004771072729623006	Kocuria soli	Kocuria	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2064846	0.0008008905796060234	Desertimonas flava	Desertimonas	Ilumatobacteraceae	Acidimicrobiales	Acidimicrobiia	Actinomycetota					
+1141887	0.00157217413854582	Sphingomonas lenta	Sphingomonas	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+2725684	0.0003282299086305921	Acinetobacter sp. NEB149	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+2589076	0.0003640199415117549	Paracoccus sp. AK26	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+2528023	0.0003889915394340173	Urbifossiella limnaea	Urbifossiella	Gemmataceae	Gemmatales	Planctomycetia	Planctomycetota	PVC group				
+1963835	0.0009724788485850433	Arboricoccus pini	Arboricoccus	Geminicoccaceae	Geminicoccales	Alphaproteobacteria	Pseudomonadota					
+280145	0.00025932769295601153	Acinetobacter colistiniresistens	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+457921	0.001620798080975072	Massilia varians	Massilia	Oxalobacteraceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+2290922	0.00021070375052675939	Lysobacter sp. TY2-98	Lysobacter	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+2918899	0.0011345586566825505	Thermus sp. NEB1569	Thermus	Thermaceae	Thermales	Deinococci	Deinococcota					
+37636	0.00021070375052675939	Thermus scotoductus	Thermus	Thermaceae	Thermales	Deinococci	Deinococcota					
+242750	0.0009076469253460404	Hallella bergensis	Hallella	Prevotellaceae	Bacteroidales	Bacteroidia	Bacteroidota	FCB group				
+485590	0.0003403675970047651	Lysobacter pocheonensis	Lysobacter	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+2714937	0.0008079204691161865	Propioniciclava coleopterorum	Propioniciclava	Propionibacteriaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+661492	0.0004700314434827709	Nocardioides panaciterrulae	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2026187	0.0006321112515802782	Bacillus pacificus	Bacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					Bacillus cereus group
+651561	0.00021070375052675939	Chryseobacterium arthrosphaerae	Chryseobacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+1283	0.00047072614239984173	Staphylococcus haemolyticus	Staphylococcus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					
+299567	0.0003403675970047651	Adhaeribacter aquaticus	Adhaeribacter	Hymenobacteraceae	Cytophagales	Cytophagia	Bacteroidota	FCB group				
+29447	0.0029660864399200793	Xanthomonas albilineans	Xanthomonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+1396505	0.0002269117313365101	Rossellomorea oryzaecorticis	Rossellomorea	Bacillaceae	Bacillales	Bacilli	Bacillota					
+2233774	0.0003086652003133246	Paracoccus endophyticus	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+1912855	0.0014749262536873156	Faecalimonas umbilicata	Faecalimonas	Lachnospiraceae	Lachnospirales	Clostridia	Bacillota					
+271432	0.0003403681853766402	Arthrobacter pigmenti	Arthrobacter	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+77097	0.000583487309151026	Vreelandella aquamarina	Vreelandella	Halomonadaceae	Oceanospirillales	Gammaproteobacteria	Pseudomonadota					
+1706839	0.00017828778890725794	Paracoccus gahaiensis	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+43669	0.0001620798080975072	Brachybacterium faecium	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+2746321	0.0008219978935192844	Pseudomonas phenolilytica	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+40215	0.0018810251227001323	Acinetobacter junii	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+2041	0.0004700314434827709	Aeromicrobium erythreum	Aeromicrobium	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+1671480	0.0009238549163662335	Paracoccus angustae	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+1189325	0.0005043417100430124	Oceanicella actignis	Oceanicella	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+2883126	0.0003727835586242666	Microvirga roseola	Microvirga	Methylobacteriaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+1813611	0.0012155996625233506	Chryseobacterium cucumeris	Chryseobacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+467091	0.00039850000030281787	Ilumatobacter fluminis	Ilumatobacter	Ilumatobacteraceae	Acidimicrobiales	Acidimicrobiia	Actinomycetota					
+1428	0.0011992395882579224	Bacillus thuringiensis	Bacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					Bacillus cereus group
+546	0.00019449576971700865	Citrobacter freundii	Citrobacter	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					Citrobacter freundii complex
+1636603	0.0005663235202339623	Acinetobacter sp. ACNIH1	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+1332188	0.0003565755778145159	Candidatus Saccharimonas aalborgensis	Candidatus Saccharimonas	Candidatus Saccharimonadaceae	Candidatus Saccharimonadales	Candidatus Saccharimonadia	Candidatus Saccharimonadota	Bacteria candidate phyla				
+86796	0.000696943174819281	Nocardioides aurantiacus	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+57003	0.0008266070212789863	Amaricoccus veronensis	Amaricoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+128785	0.00025932769295601153	Pseudoxanthomonas mexicana	Pseudoxanthomonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+525640	0.001368747521699402	Paracoccus chinensis	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+1776391	0.00042140750105351877	Romboutsia timonensis	Romboutsia	Peptostreptococcaceae	Peptostreptococcales	Clostridia	Bacillota					
+1115758	0.0005119634434438655	Romboutsia ilealis	Romboutsia	Peptostreptococcaceae	Peptostreptococcales	Clostridia	Bacillota					
+120962	0.00021101622141396492	Roseiflexus castenholzii	Roseiflexus	Roseiflexaceae	Chloroflexales	Chloroflexia	Chloroflexota					
+51665	0.0029946930239060222	Aerococcus urinaeequi	Aerococcus	Aerococcaceae	Lactobacillales	Bacilli	Bacillota					
+317	0.0001620798080975072	Pseudomonas syringae	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota				Pseudomonas syringae group genomosp. 1	Pseudomonas syringae group
+1038857	0.0005067337693739558	Kocuria sediminis	Kocuria	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2886050	0.000761775098058284	Haliplanktos anthonyquinnii	Haliplanktos	Chroococcidiopsidaceae	Chroococcidiopsidales	Cyanophyceae	Cyanobacteriota	Cyanobacteriota/Melainabacteria group				
+266	0.0009570930227040579	Paracoccus denitrificans	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+1477517	0.0003805438279887222	Pseudomonas lopnurensis	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+2825845	0.0012728681343746032	Chryseobacterium sp. PCH239	Chryseobacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+2053287	0.000470031711175249	Acinetobacter pseudolwoffii	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+47846	0.0006896899954512511	Brachybacterium conglomeratum	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+29385	0.0003079516353852637	Staphylococcus saprophyticus	Staphylococcus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					
+663607	0.0005186553859120231	Actinomycetospora straminea	Actinomycetospora	Pseudonocardiaceae	Pseudonocardiales	Actinomycetes	Actinomycetota					
+1981510	0.001069726733532893	Monoglobus pectinilyticus	Monoglobus	Monoglobaceae	Monoglobales	Clostridia	Bacillota					
+2763010	0.00019449576971700865	Corynebacterium lujinxingii	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+189966	0.00021070375052675939	Rhizomicrobium palustre	Rhizomicrobium	Micropepsaceae	Micropepsales	Alphaproteobacteria	Pseudomonadota					
+1211807	0.001711836920392739	Stutzerimonas kunmingensis	Stutzerimonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota				Stutzerimonas stutzeri subgroup	Stutzerimonas stutzeri group
+1692016	0.0010048948102045446	Marmoricola soli	Marmoricola	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2563897	0.00042160973535429247	Acinetobacter sp. 10FS3-1	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+37915	0.0001620798080975072	Dietzia maris	Dietzia	Dietziaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+397865	0.00021070375052675939	Barnesiella viscericola	Barnesiella	Barnesiellaceae	Bacteroidales	Bacteroidia	Bacteroidota	FCB group				
+1176257	0.0014452672216487697	Stutzerimonas zhaodongensis	Stutzerimonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+1276757	0.00025256904782677917	Paracoccus sigandri	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+38304	0.0022250890936996682	Corynebacterium tuberculostearicum	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+3366770	0.0008803955592372283	Chryseobacterium cupriresistens	Chryseobacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+291048	0.0006654524074691934	Caminibacter mediatlanticus	Caminibacter	Nautiliaceae	Nautiliales	Epsilonproteobacteria	Campylobacterota					
+161889	0.0014914665761163752	Corynebacterium lipophiloflavum	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+623	0.0007800799324393688	Shigella flexneri	Shigella	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					
+416568	0.0008590229829167882	Aeromicrobium flavum	Aeromicrobium	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2283195	0.0003491015636976085	Ornithinimicrobium avium	Ornithinimicrobium	Ornithinimicrobiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+544580	0.0003889915394340173	Actinomyces oris	Actinomyces	Actinomycetaceae	Actinomycetales	Actinomycetes	Actinomycetota					
+1795310	0.0015457741416277301	Paracoccus acridae	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+1414719	0.000291743654575513	Corynebacterium jeddahense	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+303	0.0012260509067744665	Pseudomonas putida	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					Pseudomonas putida group
+1779358	0.0004376154818632695	Sphingomonas metalli	Sphingomonas	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+2897335	0.0017628862212760138	Staphylococcus sp. HL28	Staphylococcus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					
+1176646	0.00042140750105351877	Sphingomonas daechungensis	Sphingomonas	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+76759	0.00021152727039459813	Pseudomonas monteilii	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					Pseudomonas putida group
+1397	0.00024311971214626083	Niallia circulans	Niallia	Bacillaceae	Bacillales	Bacilli	Bacillota					
+1137993	0.000291743654575513	Geodermatophilus africanus	Geodermatophilus	Geodermatophilaceae	Geodermatophilales	Actinomycetes	Actinomycetota					
+1137991	0.00025932769295601153	Geodermatophilus siccatus	Geodermatophilus	Geodermatophilaceae	Geodermatophilales	Actinomycetes	Actinomycetota					
+1817405	0.0003889915394340173	Abyssicoccus albus	Abyssicoccus	Abyssicoccaceae	Bacillales	Bacilli	Bacillota					
+648	0.0011831825991118026	Aeromonas caviae	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+1282	0.002300094365563336	Staphylococcus epidermidis	Staphylococcus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					
+2014610	0.00034036759699745375	Roseisolibacter agri	Roseisolibacter	Gemmatimonadaceae	Gemmatimonadales	Gemmatimonadia	Gemmatimonadota	FCB group				
+3036709	0.0001786323427006943	Acinetobacter sp. SAAs470	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+548	0.00017828778890725794	Klebsiella aerogenes	Klebsiella	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					
+665099	0.00020283601977365374	Cytobacillus oceanisediminis	Cytobacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+2678261	0.00019516112389152715	Pseudomonas sp. Pc102	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+1288636	0.0007310528996859106	Ornithinimicrobium flavum	Ornithinimicrobium	Ornithinimicrobiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2605778	0.000291743654575513	Clostridium porci	Clostridium	Clostridiaceae	Eubacteriales	Clostridia	Bacillota					
+1276	0.001377644343308167	Kytococcus sedentarius	Kytococcus	Kytococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1714359	0.0001620798080975072	Luteimonas padinae	Luteimonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+1945662	0.00031871131124097126	Paracoccus contaminans	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+2306021	0.0008722382084142843	Serinicoccus sediminis	Serinicoccus	Ornithinimicrobiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+686800	0.00048623942429252165	Aerolutibacter ruishenii	Aerolutibacter	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+767452	0.000859671315628413	Serinicoccus chungangensis	Serinicoccus	Ornithinimicrobiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+3070678	0.00019449576971700865	Neobacillus sp. PS3-34	Neobacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+2653189	0.0001904218559192437	Chroococcidiopsis sp. CCNUC1	Chroococcidiopsis	Chroococcidiopsidaceae	Chroococcidiopsidales	Cyanophyceae	Cyanobacteriota	Cyanobacteriota/Melainabacteria group				
+2025492	0.0007254168171302134	Staphylococcus sp. M0911	Staphylococcus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					
+2789776	0.00048625241230492697	Actinomarinicola tropica	Actinomarinicola	Iamiaceae	Acidimicrobiales	Acidimicrobiia	Actinomycetota					
+42256	0.0002105651069041894	Rubrobacter radiotolerans	Rubrobacter	Rubrobacteraceae	Rubrobacterales	Rubrobacteria	Actinomycetota					
+2763008	0.000706063029518954	Nocardioides sp. zg-1228	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+1972704	0.0004538234626730202	Nocardioides kandeliae	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2593973	0.00037634428076125233	Ornithinimicrobium pratense	Ornithinimicrobium	Ornithinimicrobiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+592978	0.00019449576971700865	Mediterraneibacter faecis	Mediterraneibacter	Lachnospiraceae	Lachnospirales	Clostridia	Bacillota					
+2014528	0.0005348633667217738	Corynebacterium dentalis	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+103810	0.00024311971214626083	Riemerella columbina	Riemerella	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+2604832	0.00017828778890725794	Metapseudomonas lalkuanensis	Metapseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+2966625	0.001059356306515442	Chryseobacterium sp. MA9	Chryseobacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+404589	0.0001620798080975072	Anaeromyxobacter sp. Fw109-5	Anaeromyxobacter	Anaeromyxobacteraceae	Myxococcales	Myxococcia	Myxococcota					
+322509	0.0004221807163261272	Dietzia kunjamensis	Dietzia	Dietziaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+571	0.0005748869945502914	Klebsiella oxytoca	Klebsiella	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					
+334736	0.00024311971214626083	Sporosarcina soli	Sporosarcina	Caryophanaceae	Bacillales	Bacilli	Bacillota					
+2829816	0.0015929448188643565	Exiguobacterium sp. PFWT01	Exiguobacterium		Bacillales	Bacilli	Bacillota					
+1432564	0.0008104230006837329	Brachybacterium aquaticum	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+1249101	0.00019449576971700865	Mycolicibacterium celeriflavum	Mycolicibacterium	Mycobacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+1697	0.00016786837267241818	Corynebacterium ammoniagenes	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+59779	0.00019919914974441113	Paracoccus marcusii	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+1443480	0.0003727835586242666	Pseudomonas iranica	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+946333	0.0005348779817862903	Piscinibacter gummiphilus	Piscinibacter	Sphaerotilaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+1377	0.0007578446589884087	Aerococcus viridans	Aerococcus	Aerococcaceae	Lactobacillales	Bacilli	Bacillota					
+137591	0.000761775098058284	Weissella cibaria	Weissella	Lactobacillaceae	Lactobacillales	Bacilli	Bacillota					
+3030011	0.0011294827893984312	Paracoccus sp. S3-43	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+416230	0.00017828778890725794	Brachybacterium zhongshanense	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+2919921	0.00019449576971700865	Acinetobacter zhairuonensis	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+2903900	0.0001801731292697893	Paracoccus everestensis	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+3368557	0.0010839892660998679	Amaricoccus sp. B4	Amaricoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+2654280	0.0003241596161950144	Paracoccus sp. SMMA_5_TC	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+2691959	0.0001620798080975072	Nocardioides flavescens	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+102684	0.00019449576971700865	Streptococcus infantarius	Streptococcus	Streptococcaceae	Lactobacillales	Bacilli	Bacillota					
+453835	0.0014555150466516523	Alishewanella aestuarii	Alishewanella	Alteromonadaceae	Alteromonadales	Gammaproteobacteria	Pseudomonadota					
+876450	0.0014754203167010108	Kocuria assamensis	Kocuria	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2202149	0.00021070375052675939	Thermomonas aquatica	Thermomonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+1610489	0.0007455671172485332	Corynebacterium pollutisoli	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+1308	0.0027212849984275403	Streptococcus thermophilus	Streptococcus	Streptococcaceae	Lactobacillales	Bacilli	Bacillota					
+1280843	0.0001620798080975072	Actinomyces haliotis	Actinomyces	Actinomycetaceae	Actinomycetales	Actinomycetes	Actinomycetota					
+2303539	0.00043098494425925226	Cognatiluteimonas weifangensis	Cognatiluteimonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+284581	0.00017828778890725794	Priestia koreensis	Priestia	Bacillaceae	Bacillales	Bacilli	Bacillota					
+2080419	0.0003566811981170142	Deinococcus sp. NW-56	Deinococcus	Deinococcaceae	Deinococcales	Deinococci	Deinococcota					
+2751251	0.0005528806604470068	Exiguobacterium qingdaonense	Exiguobacterium		Bacillales	Bacilli	Bacillota					
+1707785	0.0006128050593772381	Massilia sp. WG5	Massilia	Oxalobacteraceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+1305696	0.00021070375052675939	Novosphingobium arabidopsis	Novosphingobium	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+550	0.0006159032707705274	Enterobacter cloacae	Enterobacter	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					Enterobacter cloacae complex
+33959	0.00022970269367911957	Lactobacillus johnsonii	Lactobacillus	Lactobacillaceae	Lactobacillales	Bacilli	Bacillota					
+2698900	0.0003079516353852637	Gordonia sp. JH63	Gordonia	Gordoniaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+208962	0.0005783372726475104	Escherichia albertii	Escherichia	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					
+683153	0.0004538234626730202	Chryseomicrobium imtechense	Chryseomicrobium	Caryophanaceae	Bacillales	Bacilli	Bacillota					
+642780	0.00027553567425194874	Nocardioides scoriae	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+1630595	0.0020908295244578433	Nocardioides ginkgobilobae	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2751370	0.0003241596161950144	Rhabdothermincola sediminis	Rhabdothermincola	Iamiaceae	Acidimicrobiales	Acidimicrobiia	Actinomycetota					
+36822	0.00021070375052675939	Gordonia rubripertincta	Gordonia	Gordoniaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+3081771	0.0002270212577733505	Acinetobacter sp. 16	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+86171	0.0006538180685836825	Micrococcus antarcticus	Micrococcus	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+397278	0.0004376154818632695	Nocardioides aequoreus	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+823	0.0005672793283412752	Parabacteroides distasonis	Parabacteroides	Tannerellaceae	Bacteroidales	Bacteroidia	Bacteroidota	FCB group				
+199441	0.0003241596161950144	Halalkalibacter krulwichiae	Halalkalibacter	Bacillaceae	Bacillales	Bacilli	Bacillota					
+2975952	0.0003889915394340173	Actinomycetospora sp. NBC_00405	Actinomycetospora	Pseudonocardiaceae	Pseudonocardiales	Actinomycetes	Actinomycetota					
+346181	0.00048623942429252165	Aerolutibacter daejeonensis	Aerolutibacter	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+215691	0.0003403675970047651	Thermomonas brevis	Thermomonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+2033033	0.0002269117313365101	Aeromonas sp. CU5	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+29394	0.00017828778890725794	Dolosigranulum pigrum	Dolosigranulum	Carnobacteriaceae	Lactobacillales	Bacilli	Bacillota					
+342942	0.00025932769295601153	Mediterraneibacter glycyrrhizinilyticus	Mediterraneibacter	Lachnospiraceae	Lachnospirales	Clostridia	Bacillota					
+254787	0.00016208636530137273	Paeniglutamicibacter gangotriensis	Paeniglutamicibacter	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+343403	0.000696943174819281	Costertonia aggregata	Costertonia	Flavobacteriaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+54299	0.00025932769295601153	Chroococcidiopsis thermalis	Chroococcidiopsis	Chroococcidiopsidaceae	Chroococcidiopsidales	Cyanophyceae	Cyanobacteriota	Cyanobacteriota/Melainabacteria group				
+1285192	0.0005996952899604642	Janibacter cremeus	Janibacter	Intrasporangiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+3388267	0.00018583055727829946	Nocardioides terrisoli	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2736757	0.0007131511556290318	Nocardioides campestrisoli	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2781983	0.0008266070212972868	Brachybacterium epidermidis	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+223184	0.0002269117313365101	Kocuria marina	Kocuria	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1564159	0.00017828778890725794	Geodermatophilus pulveris	Geodermatophilus	Geodermatophilaceae	Geodermatophilales	Actinomycetes	Actinomycetota					
+622	0.0004700314434827709	Shigella dysenteriae	Shigella	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					
+2973512	0.00019449576971700865	Nitrospira tepida	Nitrospira	Nitrospiraceae	Nitrospirales	Nitrospiria	Nitrospirota					
+2856555	0.0006950497336131829	Micrococcus porci	Micrococcus	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2161824	0.0003241596161950144	Alteripontixanthobacter maritimus	Alteripontixanthobacter	Erythrobacteraceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+2813777	0.0005186553859120231	Staphylococcus sp. SB1-57	Staphylococcus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					
+2496270	0.0003727835586242666	Seramator thermalis	Seramator	Dysgonomonadaceae	Bacteroidales	Bacteroidia	Bacteroidota	FCB group				
+1921566	0.0005487738125575491	Nocardioides cavernae	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+3095075	0.000761775098058284	Nocardioides renjunii	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+1643336	0.0003079516353852637	Mesobacillus maritimus	Mesobacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+1583	0.0005672793283412752	Weissella confusa	Weissella	Lactobacillaceae	Lactobacillales	Bacilli	Bacillota					
+864069	0.0002269117313365101	Microvirga lotononidis	Microvirga	Methylobacteriaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+3162531	0.00025932769295601153	Geodermatophilus maliterrae	Geodermatophilus	Geodermatophilaceae	Geodermatophilales	Actinomycetes	Actinomycetota					
+1490030	0.00018065021951880445	Paracoccus lutimaris	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+2810513	0.000697259037230579	Agrococcus sp. Marseille-Q4369	Agrococcus	Microbacteriaceae	Micrococcales	Actinomycetes	Actinomycetota					
+92933	0.00024311971214626083	Azospirillum doebereinerae	Azospirillum	Azospirillaceae	Rhodospirillales	Alphaproteobacteria	Pseudomonadota					
+32013	0.0004538234626730202	Comamonas terrigena	Comamonas	Comamonadaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+675281	0.0003565755778145159	Aquibium microcysteis	Aquibium	Phyllobacteriaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+2849779	0.00024311971214626083	Aquihabitans sp. G128	Aquihabitans	Iamiaceae	Acidimicrobiales	Acidimicrobiia	Actinomycetota					
+2968968	0.001065836212735319	Stutzerimonas degradans	Stutzerimonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					Stutzerimonas stutzeri group
+2008449	0.0009969240388470416	Ornithinimicrobium panacihumi	Ornithinimicrobium	Ornithinimicrobiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+131080	0.00019449576971700865	Limnobacter thiooxidans	Limnobacter	Burkholderiaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+1545044	0.0003889915394340173	Paracoccus sanguinis	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+471	0.0001620798080975072	Acinetobacter calcoaceticus	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					Acinetobacter calcoaceticus/baumannii complex
+2315330	0.0005165300947245335	Sphingomonas ginkgonis	Sphingomonas	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+386874	0.0004376154818632695	Sphingomonas sediminicola	Sphingomonas	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+2912055	0.00027553567376576224	Pseudomonas oligotrophica	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+2259340	0.00019449576971700865	Paracoccus suum	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+2812658	0.0002593340749542435	Paracoccus methylovorus	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+710648	0.00017828778890725794	Acinetobacter sp. Tol 5	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+203799	0.00019449576971700865	Nocardioides aquiterrae	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2594265	0.00024617065315105905	Ornithinimicrobium ciconiae	Ornithinimicrobium	Ornithinimicrobiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1076331	0.0001620798080975072	Arsenicicoccus dermatophilus	Arsenicicoccus	Intrasporangiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+111831	0.0003241596161950144	Defluviicoccus vanus	Defluviicoccus	Rhodospirillaceae	Rhodospirillales	Alphaproteobacteria	Pseudomonadota					
+709839	0.0003403675970047651	Noviherbaspirillum autotrophicum	Noviherbaspirillum	Oxalobacteraceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+1260	0.00027553567376576224	Finegoldia magna	Finegoldia	Peptoniphilaceae	Tissierellales	Tissierellia	Bacillota					
+72000	0.0003889915394340173	Kocuria rhizophila	Kocuria	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+682973	0.0005024474051022723	Chryseomicrobium palamuruense	Chryseomicrobium	Caryophanaceae	Bacillales	Bacilli	Bacillota					
+1108	0.000321889681538384	Chloroflexus aurantiacus	Chloroflexus	Chloroflexaceae	Chloroflexales	Chloroflexia	Chloroflexota					
+104176	0.0004236760830656458	Oscillochloris trichoides	Oscillochloris	Oscillochloridaceae	Chloroflexales	Chloroflexia	Chloroflexota					
+2731552	0.0005808830188569382	Pseudomonas solani	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+43769	0.0002269117313365101	Corynebacterium propinquum	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+2108360	0.00024311971214626083	Microvirga tunisiensis	Microvirga	Methylobacteriaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+147207	0.0010859347142532984	Collinsella intestinalis	Collinsella	Coriobacteriaceae	Coriobacteriales	Coriobacteriia	Actinomycetota					
+147206	0.0006159032707705274	Collinsella stercoris	Collinsella	Coriobacteriaceae	Coriobacteriales	Coriobacteriia	Actinomycetota					
+223967	0.00021070375052675939	Methylorubrum populi	Methylorubrum	Methylobacteriaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+881260	0.00017831116820880247	Enterobacter bugandensis	Enterobacter	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					
+288426	0.0001620798080975072	Paracoccus marinus	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+913944	0.0004538234626730202	Actinomycetospora callitridis	Actinomycetospora	Pseudonocardiaceae	Pseudonocardiales	Actinomycetes	Actinomycetota					
+1358440	0.0002269117313365101	Lutibaculum baratangense	Lutibaculum	Tepidamorphaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+116087	0.00027553567376576224	Gallicola barnesae	Gallicola	Peptoniphilaceae	Tissierellales	Tissierellia	Bacillota					
+173362	0.0006147845585629628	Brachybacterium paraconglomeratum	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+363888	0.0008428150021070375	Tumebacillus ginsengisoli	Tumebacillus	Alicyclobacillaceae	Bacillales	Bacilli	Bacillota					
+2071607	0.0006342365427677677	Sphingomonas rhizophila	Sphingomonas	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+2665493	0.00025932769295601153	Paracoccus pueri	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+3129232	0.0003893749979875876	Actinomycetospora flava	Actinomycetospora	Pseudonocardiaceae	Pseudonocardiales	Actinomycetes	Actinomycetota					
+651	0.0012399400613953724	Aeromonas media	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+3110227	0.0003403675970047651	Caproicibacter sp. BJN0012	Caproicibacter	Acutalibacteraceae	Eubacteriales	Clostridia	Bacillota					
+2607998	0.00021070375052675939	Pareuzebyella sediminis	Pareuzebyella	Flavobacteriaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+2884874	0.0001620798080975072	Thermomonas paludicola	Thermomonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+347534	0.00025932769295601153	Zobellella denitrificans	Zobellella	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+459472	0.00019449576971700865	Planococcus glaciei	Planococcus	Caryophanaceae	Bacillales	Bacilli	Bacillota					
+1204385	0.00032415962369352513	Litorilinea aerophila	Litorilinea	Caldilineaceae	Caldilineales	Caldilineae	Chloroflexota					
+2778068	0.00020979481218823454	Aeromonas sp. FDAARGOS 1419	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+1293	0.0001620798080975072	Staphylococcus gallinarum	Staphylococcus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					
+79883	0.0001620798080975072	Sutcliffiella horikoshii	Sutcliffiella	Bacillaceae	Bacillales	Bacilli	Bacillota					
+2074	0.00017828778890725794	Pseudonocardia autotrophica	Pseudonocardia	Pseudonocardiaceae	Pseudonocardiales	Actinomycetes	Actinomycetota					
+1485545	0.00021070375052675939	Ghiorsea bivora	Ghiorsea		Mariprofundales	Candidatius Mariprofundia	Pseudomonadota					
+1391911	0.000291743654575513	Micrococcus aloeverae	Micrococcus	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2728846	0.0003079516353852637	Massilia polaris	Massilia	Oxalobacteraceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+1285901	0.0002269117313365101	Tessaracoccus defluvii	Tessaracoccus	Propionibacteriaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+357808	0.00045351099178221225	Roseiflexus sp. RS-1	Roseiflexus	Roseiflexaceae	Chloroflexales	Chloroflexia	Chloroflexota					
+2760308	0.00127286779404122	Propioniciclava sp. MC1595	Propioniciclava	Propionibacteriaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2420305	0.00019449576971700865	Acinetobacter sp. FDAARGOS_560	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+38289	0.0002269117238379994	Corynebacterium jeikeium	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+433649	0.00025178492458497007	Nocardioides marmoribigeumensis	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+663606	0.00024273625359269048	Actinomycetospora chibensis	Actinomycetospora	Pseudonocardiaceae	Pseudonocardiales	Actinomycetes	Actinomycetota					
+1335	0.0005161678064722722	Streptococcus equinus	Streptococcus	Streptococcaceae	Lactobacillales	Bacilli	Bacillota					
+3077789	0.0003241596161950144	Domibacillus sp. DTU_2020_1001157_1_SI_ALB_TIR_016	Domibacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+988827	0.0006645272131997796	Kocuria oceani	Kocuria	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+47246	0.0003403675970047651	[Clostridium] viride		Oscillospiraceae	Eubacteriales	Clostridia	Bacillota					
+29405	0.0002269117313365101	Microlunatus phosphovorus	Microlunatus	Propionibacteriaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+301302	0.0002797513028493064	Roseburia faecis	Roseburia	Lachnospiraceae	Lachnospirales	Clostridia	Bacillota					
+2743575	0.00025932769295601153	Acinetobacter sp. NEB 394	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+75385	0.00025932769295601153	Micropruina glycogenica	Micropruina	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2925842	0.0002269117313365101	Luteimonas sp. S4-F44	Luteimonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+657651	0.0004538234626730202	Paracoccus caeni	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+129985	0.0008455013819933598	Mesobacillus jeotgali	Mesobacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+1414720	0.00019449576971700865	Clostridium saudiense	Clostridium	Clostridiaceae	Eubacteriales	Clostridia	Bacillota					
+421530	0.00021070375052675939	Epilithonimonas bovis	Epilithonimonas	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+1940617	0.0003727835586242666	Angustibacter speluncae	Angustibacter	Kineosporiaceae	Kineosporiales	Actinomycetes	Actinomycetota					
+2865112	0.0005996952899607767	Agrilutibacter terrestris	Agrilutibacter	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+393310	0.00027553567376576224	Skermanella aerolata	Skermanella	Azospirillaceae	Rhodospirillales	Alphaproteobacteria	Pseudomonadota					
+1806508	0.00025932769241228095	Candidatus Promineifilum breve	Candidatus Promineifilum	Candidatus Promineifilaceae	Candidatus Promineifilales	Ardenticatenia	Chloroflexota					
+2248773	0.00034923914168060913	Ornithinimicrobium cerasi	Ornithinimicrobium	Ornithinimicrobiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1758179	0.00019449576971700865	Aeromonas sp. ASNIH5	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+2045012	0.00019449576971700865	Clostridium minihomine	Clostridium	Clostridiaceae	Eubacteriales	Clostridia	Bacillota					
+1549639	0.0004538234626730202	Rufibacter quisquiliarum	Rufibacter	Hymenobacteraceae	Cytophagales	Cytophagia	Bacteroidota	FCB group				
+1718	0.00024311971214626088	Corynebacterium glutamicum	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+545619	0.0001620798080975072	Paraoerskovia marina	Paraoerskovia	Cellulomonadaceae	Micrococcales	Actinomycetes	Actinomycetota					
+715784	0.00019725122881250918	Nocardioides iriomotensis	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+1114924	0.00018357786958703309	Albimonas pacifica	Albimonas	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+187400	0.00042140750105351877	Paracoccus zeaxanthinifaciens	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+1610493	0.00024311971214626083	Tessaracoccus flavus	Tessaracoccus	Propionibacteriaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+29430	0.000584237114041553	Acinetobacter haemolyticus	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+310354	0.0003079516353852637	Catellatospora coxensis	Catellatospora	Micromonosporaceae	Micromonosporales	Actinomycetes	Actinomycetota					
+1508404	0.0003079516353852637	Jeotgalibacillus malaysiensis	Jeotgalibacillus	Caryophanaceae	Bacillales	Bacilli	Bacillota					
+2801337	0.0003079516353852637	Nocardioides baculatus	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+317577	0.0007294335541875948	Deinococcus ficus	Deinococcus	Deinococcaceae	Deinococcales	Deinococci	Deinococcota					
+370977	0.00019449576971700865	Brevundimonas aveniformis	Brevundimonas	Caulobacteraceae	Caulobacterales	Alphaproteobacteria	Pseudomonadota					
+1710	0.00016397895054375537	Cellulosimicrobium cellulans	Cellulosimicrobium	Promicromonosporaceae	Micrococcales	Actinomycetes	Actinomycetota					
+29382	0.00019449576971700865	Staphylococcus cohnii	Staphylococcus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					Staphylococcus cohnii species complex
+690417	0.0005470478567711043	Paracoccus sphaerophysae	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+3391427	0.00021175118942381386	Corynebacterium sp. LaCa222	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+1428684	0.0018021969770884321	Exiguobacterium alkaliphilum	Exiguobacterium		Bacillales	Bacilli	Bacillota					
+3151487	0.0005270559177198238	Acinetobacter thermotolerans	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+339	0.0001620798080975072	Xanthomonas campestris	Xanthomonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+2962064	0.0003241596161950144	Microbacterium sp. M28	Microbacterium	Microbacteriaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1348774	0.000291743654575513	Croceicoccus naphthovorans	Croceicoccus	Erythrobacteraceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+2604537	0.00021070375052675939	Altererythrobacter sp. BO-6	Altererythrobacter	Erythrobacteraceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+332249	0.0005348633667217738	Truepera radiovictrix	Truepera	Trueperaceae	Trueperales	Deinococci	Deinococcota					
+2732163	0.0003565755778145159	Limnobacter profundi	Limnobacter	Burkholderiaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+2596828	0.00017828778890725794	Microlunatus elymi	Microlunatus	Propionibacteriaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2686210	0.0002755413982570339	Streptococcus ruminicola	Streptococcus	Streptococcaceae	Lactobacillales	Bacilli	Bacillota					
+564	0.0005996952899607767	Escherichia fergusonii	Escherichia	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					
+1317125	0.00048623942429252165	Pontibacter indicus	Pontibacter	Hymenobacteraceae	Cytophagales	Cytophagia	Bacteroidota	FCB group				
+3020716	0.00030809775949719556	Acinetobacter sp. GSS19	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+748909	0.00042140750105351877	Nocardioides alpinus	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+3069708	0.0004538257197884158	Brachybacterium sp. GU-2	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+1416876	0.000810399040487536	Actinomycetospora rhizophila	Actinomycetospora	Pseudonocardiaceae	Pseudonocardiales	Actinomycetes	Actinomycetota					
+431060	0.00021070375052675939	Roseateles terrae	Roseateles	Sphaerotilaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+2752306	0.00021070375052675939	Luteimonas deserti	Luteimonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+77585	0.0003079516353852637	Craurococcus roseus	Craurococcus	Acetobacteraceae	Acetobacterales	Alphaproteobacteria	Pseudomonadota					
+2921704	0.0003248893253026326	Chryseomicrobium sp. FSL W7-1435	Chryseomicrobium	Caryophanaceae	Bacillales	Bacilli	Bacillota					
+363832	0.0003241596161950144	Solirubrobacter soli	Solirubrobacter	Solirubrobacteraceae	Solirubrobacterales	Thermoleophilia	Actinomycetota					
+1123558	0.0001620798080975072	Leucobacter kyeonggiensis	Leucobacter	Microbacteriaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2760093	0.0003241596161950144	Paracoccus amoyensis	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+1532023	0.0005491340270658947	Qipengyuania sediminis	Qipengyuania	Erythrobacteraceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+2751250	0.0003096072894071395	Exiguobacterium algae	Exiguobacterium		Bacillales	Bacilli	Bacillota					
+1778666	0.00017828778890725794	Azohydromonas riparia	Azohydromonas	Sphaerotilaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+336292	0.0002269117313365101	Paracoccus tibetensis	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+2714944	0.0006159032707705274	Sphingomonas sinipercae	Sphingomonas	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+237446	0.0002269117313365101	Lactobacillus kitasatonis	Lactobacillus	Lactobacillaceae	Lactobacillales	Bacilli	Bacillota					
+1852370	0.0005024474051022723	Prevotellamassilia timonensis	Prevotellamassilia	Prevotellaceae	Bacteroidales	Bacteroidia	Bacteroidota	FCB group				
+2708348	0.00016434647100541246	Acinetobacter sp. WY4	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+34005	0.0005348633667217738	Paracoccus kocurii	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+134034	0.00019449576972396823	Corynebacterium freneyi	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+927083	0.0002269117313365101	Sandaracinus amylolyticus	Sandaracinus	Sandaracinaceae	Polyangiales		Myxococcota					
+397258	0.00027553567376576224	Nocardioides hwasunensis	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+1081598	0.00019449576971700865	Bacillus coreaensis	Bacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+89152	0.0004700314434827709	Peptacetobacter hiranonis	Peptacetobacter	Peptostreptococcaceae	Peptostreptococcales	Clostridia	Bacillota					
+1552759	0.0001620798080975072	Mycolicibacterium grossiae	Mycolicibacterium	Mycobacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+2599412	0.00037061279411252534	Paracoccus aurantiacus	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+2017485	0.0005348633667217738	Brachybacterium avium	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+2108432	0.00021070375052675939	Tessaracoccus nasisuum	Tessaracoccus	Propionibacteriaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+1499686	0.0005348633667217738	Pseudomonas saudiphocaensis	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+3115209	0.0003079516353852637	Janibacter alittae	Janibacter	Intrasporangiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1815559	0.0003241596161950144	Cellvibrio fontiphilus	Cellvibrio	Cellvibrionaceae	Cellvibrionales	Gammaproteobacteria	Pseudomonadota					
+1881615	0.00018236170270502288	Chroococcidiopsis muralis	Chroococcidiopsis	Chroococcidiopsidaceae	Chroococcidiopsidales	Cyanophyceae	Cyanobacteriota	Cyanobacteriota/Melainabacteria group				
+2810349	0.0001620798080975072	Bacillus suaedaesalsae	Bacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+3070679	0.0002658585652496533	Neobacillus sp. PS3-40	Neobacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+433648	0.00048623942429252165	Nocardioides sediminis	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2589815	0.0003565755778145159	Amaricoccus solimangrovi	Amaricoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+2961959	0.00048623942429252165	Profundicola chukchiensis	Profundicola	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+453783	0.00017828778890725794	Lysobacter soli	Lysobacter	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+196162	0.00024311971214626083	Nocardioides sp. JS614	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+301	0.0005016235837205456	Ectopseudomonas oleovorans	Ectopseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+2996004	0.00045372898110606843	Brachybacterium sp. NBEC-018	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+1445030	0.0007455671172485332	Lysobacter caeni	Lysobacter	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+3070656	0.0002269117313365101	Paludihabitans sp. MB14-C6	Paludihabitans	Oscillospiraceae	Eubacteriales	Clostridia	Bacillota					
+1528099	0.00021070375052675939	Lawsonella clevelandensis	Lawsonella	Lawsonellaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+99656	0.00017302569965901225	[Clostridium] fimetarium	Lachnoclostridium	Lachnospiraceae	Lachnospirales	Clostridia	Bacillota					
+1817596	0.00021110043367001508	Nocardioides intraradicalis	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+244366	0.0009076469253460404	Klebsiella variicola	Klebsiella	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					Klebsiella pneumoniae complex
+1833852	0.000194496100119186	Desulforamulus ferrireducens	Desulforamulus	Peptococcaceae	Eubacteriales	Clostridia	Bacillota					
+2032623	0.0006907581272136813	Paracoccus salipaludis	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+138851	0.00019061173602186754	Treponema parvum	Treponema	Treponemataceae	Spirochaetales	Spirochaetia	Spirochaetota					
+3149046	0.00024311971214626083	Moraxella sp. K02	Moraxella	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+2724150	0.001027794733482453	Romboutsia sp. CE17	Romboutsia	Peptostreptococcaceae	Peptostreptococcales	Clostridia	Bacillota					
+366888	0.000291743654575513	Brevibacterium samyangense	Brevibacterium	Brevibacteriaceae	Micrococcales	Actinomycetes	Actinomycetota					
+290306	0.00016347958534188077	Paracoccus koreensis	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+433659	0.00033761213790926457	Nocardioides mesophilus	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2026188	0.0003241596161950144	Bacillus tropicus	Bacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					Bacillus cereus group
+392597	0.000307951635405573	Piscinibacter aquaticus	Piscinibacter	Sphaerotilaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+2055	0.00021070375052675939	Gordonia terrae	Gordonia	Gordoniaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+357441	0.00019449576971700865	Enterococcus lactis	Enterococcus	Enterococcaceae	Lactobacillales	Bacilli	Bacillota					
+912552	0.0003079516353852637	Conexibacter arvalis	Conexibacter	Conexibacteraceae	Solirubrobacterales	Thermoleophilia	Actinomycetota					
+650	0.0005360767124500435	Aeromonas jandaei	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+2508708	0.0005215719124283723	Lactobacillus mulieris	Lactobacillus	Lactobacillaceae	Lactobacillales	Bacilli	Bacillota					
+3031803	0.0003241596161950144	Chryseobacterium sp. WX	Chryseobacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+2885764	0.00025932769295601153	Globicatella sp. PHS-GS-PNBC-21-1553	Globicatella	Aerococcaceae	Lactobacillales	Bacilli	Bacillota					
+857417	0.0005183739695139338	Janibacter indicus	Janibacter	Intrasporangiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1933902	0.00032429825981758443	Rubrobacter spartanus	Rubrobacter	Rubrobacteraceae	Rubrobacterales	Rubrobacteria	Actinomycetota					
+2094151	0.00019449576971700865	Paramuribaculum intestinale	Paramuribaculum	Muribaculaceae	Bacteroidales	Bacteroidia	Bacteroidota	FCB group				
+1501662	0.00025932769295601153	Streptococcus parasuis	Streptococcus	Streptococcaceae	Lactobacillales	Bacilli	Bacillota					
+437897	0.0001620798080975072	Megamonas funiformis	Megamonas	Selenomonadaceae	Selenomonadales	Negativicutes	Bacillota					
+2011008	0.00017828778890725794	Bacillus alkalisoli	Bacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+1830	0.00025932769295601153	Rhodococcus ruber	Rhodococcus	Nocardiaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+2571029	0.000291743654575513	Brachybacterium sp. SGAir0954	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+299767	0.00019449576971700865	Enterobacter ludwigii	Enterobacter	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					Enterobacter cloacae complex
+1368430	0.00027553567376576224	Rhizobium rosettiformans	Rhizobium	Rhizobiaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+1496	0.0009000456797486581	Clostridioides difficile	Clostridioides	Peptostreptococcaceae	Peptostreptococcales	Clostridia	Bacillota					
+2733571	0.0001620798080975072	Trueperella pecoris	Trueperella	Actinomycetaceae	Actinomycetales	Actinomycetes	Actinomycetota					
+2575440	0.00034745845476128124	Nocardioides jishulii	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+692370	0.000291743654575513	Tsuneonella dongtanensis	Tsuneonella	Erythrobacteraceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+37928	0.00028643166670174933	Crystallibacter crystallopoietes	Crystallibacter	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2420300	0.0001620798080975072	Acinetobacter sp. FDAARGOS_493	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+1737	0.00017828778890725794	Paraclostridium tenue	Paraclostridium	Peptostreptococcaceae	Peptostreptococcales	Clostridia	Bacillota					
+2035835	0.0003403675970047651	Geodermatophilus chilensis	Geodermatophilus	Geodermatophilaceae	Geodermatophilales	Actinomycetes	Actinomycetota					
+2685869	0.0003079516353852637	Nocardioides ochotonae	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+29401	0.0001620798080975072	Pseudonocardia halophobica	Pseudonocardia	Pseudonocardiaceae	Pseudonocardiales	Actinomycetes	Actinomycetota					
+53418	0.00040869399503002903	Treponema lecithinolyticum	Treponema	Treponemataceae	Spirochaetales	Spirochaetia	Spirochaetota					
+2983215	0.00021099090071125966	Acinetobacter sp. ESL0695	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+1383885	0.00021070375052675939	Flagellimonas maritima	Flagellimonas	Flavobacteriaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+1077935	0.00025932769295601153	Paracoccus zhejiangensis	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+518693	0.00027553567376576224	Exiguobacterium arabatum	Exiguobacterium		Bacillales	Bacilli	Bacillota					
+247333	0.00038745751429505355	Serinicoccus marinus	Serinicoccus	Ornithinimicrobiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+490573	0.000291743654575513	Solirubrobacter ginsenosidimutans	Solirubrobacter	Solirubrobacteraceae	Solirubrobacterales	Thermoleophilia	Actinomycetota					
+158836	0.0009526557905785484	Enterobacter hormaechei	Enterobacter	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					Enterobacter cloacae complex
+621	0.0003244972505819377	Shigella boydii	Shigella	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					
+111564	0.00017828778890725794	Kineosphaera limosa	Kineosphaera	Dermatophilaceae	Micrococcales	Actinomycetes	Actinomycetota					
+3077782	0.0003727835586242666	Qipengyuania zhejiangensis	Qipengyuania	Erythrobacteraceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+370524	0.00017828778890725794	Mycolicibacterium pallens	Mycolicibacterium	Mycobacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+2974023	0.0002269117313365101	Fontisphaera persica	Fontisphaera	Fontisphaeraceae	Limisphaerales	Verrucomicrobiia	Verrucomicrobiota	PVC group				
+41276	0.00017828778890725794	Brevundimonas vesicularis	Brevundimonas	Caulobacteraceae	Caulobacterales	Alphaproteobacteria	Pseudomonadota					
+3383025	0.0002269117313365101	Peredibacter sp. HCB2-198	Peredibacter	Bacteriovoracaceae	Bacteriovoracales	Bacteriovoracia	Bdellovibrionota					
+254247	0.00017828778890725794	Aquicella siphonis	Aquicella	Coxiellaceae	Legionellales	Gammaproteobacteria	Pseudomonadota					
+1882682	0.00024311971214626083	Microvirga ossetica	Microvirga	Methylobacteriaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+3019890	0.0003727835586242666	Microbacterium sp. nov. GSS16	Microbacterium	Microbacteriaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1719035	0.0003403675970047651	Pontibacter locisalis	Pontibacter	Hymenobacteraceae	Cytophagales	Cytophagia	Bacteroidota	FCB group				
+33934	0.0005024474051022723	Anoxybacillus flavithermus	Anoxybacillus	Anoxybacillaceae	Bacillales	Bacilli	Bacillota					
+252230	0.0004467326049165042	Nocardioides ganghwensis	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+666	0.00019449576971700865	Vibrio cholerae	Vibrio	Vibrionaceae	Vibrionales	Gammaproteobacteria	Pseudomonadota					
+1682732	0.0001620798080975072	Nocardioides pakistanensis	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+163202	0.000291743654575513	Corynebacterium appendicis	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+1330072	0.0001620798080975072	Lampropedia puyangensis	Lampropedia	Comamonadaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+273527	0.0003565755778145159	Exiguobacterium aestuarii	Exiguobacterium		Bacillales	Bacilli	Bacillota					
+1179670	0.00030795316706784363	Micrococcus sp. KBS0714	Micrococcus	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+708634	0.0006494054468833209	Aquabacterium limnoticum	Aquabacterium		Burkholderiales	Betaproteobacteria	Pseudomonadota					
+2653851	0.0004538234626730202	Rubrobacter tropicus	Rubrobacter	Rubrobacteraceae	Rubrobacterales	Rubrobacteria	Actinomycetota					
+69	0.00019449576971700865	Lysobacter enzymogenes	Lysobacter	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+363863	0.00025932769295601153	Microlunatus ginsengisoli	Microlunatus	Propionibacteriaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+402297	0.0003079516353852637	Nocardioides daphniae	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2870860	0.0004538234626730202	Pseudomonas sp. DNDY-54	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+33889	0.00040519952024376866	Brevibacterium casei	Brevibacterium	Brevibacteriaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1926282	0.0011370979020577181	Kocuria massiliensis	Kocuria	Micrococcaceae	Micrococcales	Actinomycetes	Actinomycetota					
+300	0.00027553567376576224	Ectopseudomonas mendocina	Ectopseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+2133960	0.00019824098829965349	Paraconexibacter algicola	Paraconexibacter	Paraconexibacteraceae	Solirubrobacterales	Thermoleophilia	Actinomycetota					
+1296	0.00017825903388630216	Mammaliicoccus sciuri	Mammaliicoccus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					
+673562	0.00021070375052675939	Pseudonocardia khuvsgulensis	Pseudonocardia	Pseudonocardiaceae	Pseudonocardiales	Actinomycetes	Actinomycetota					
+29388	0.00024311971214626083	Staphylococcus capitis	Staphylococcus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					
+2816048	0.00022833841849211425	Paracoccus shandongensis	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+1661	0.00025932769295601153	Trueperella pyogenes	Trueperella	Actinomycetaceae	Actinomycetales	Actinomycetes	Actinomycetota					
+77675	0.00025932769295601153	Paracraurococcus ruber	Paracraurococcus	Roseomonadaceae	Acetobacterales	Alphaproteobacteria	Pseudomonadota					
+2925837	0.00019449576971700865	Acinetobacter sp. LUNF3	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+34003	0.0001620798080975072	Paracoccus aminophilus	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+1737568	0.00017828778890725794	Croceibacterium salegens	Croceibacterium	Erythrobacteraceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+2303410	0.00017828778890725794	Simulacricoccus ruber	Simulacricoccus	Myxococcaceae	Myxococcales	Myxococcia	Myxococcota					
+455078	0.00027553567376576224	Rhodocytophaga aerolata	Rhodocytophaga	Rhodocytophagaceae	Cytophagales	Cytophagia	Bacteroidota	FCB group				
+73010	0.00024311971214626083	Aeromonas encheleia	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+351091	0.00017781538750942128	Oscillibacter valericigenes	Oscillibacter	Oscillospiraceae	Eubacteriales	Clostridia	Bacillota					
+1776034	0.000875230963726539	Coralloluteibacterium stylophorae	Coralloluteibacterium	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+666686	0.0002667520130848304	Bacillus sp. 1NLA3E	Bacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+3049801	0.00027553567376576224	Corynebacterium suedekumii	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+28202	0.00024311971214626083	Peredibacter starrii	Peredibacter	Bacteriovoracaceae	Bacteriovoracales	Bacteriovoracia	Bdellovibrionota					
+390641	0.00017828778890725794	Wenxinia marina	Wenxinia	Roseobacteraceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+686624	0.00025932769295601153	Tessaracoccus oleiagri	Tessaracoccus	Propionibacteriaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2585369	0.00021336082066035353	Rubellimicrobium rubrum	Rubellimicrobium	Roseobacteraceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+2606626	0.0005024474051022723	Sodaliphilus pleomorphus	Sodaliphilus	Muribaculaceae	Bacteroidales	Bacteroidia	Bacteroidota	FCB group				
+57002	0.00030797768088060057	Amaricoccus tamworthensis	Amaricoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+2714938	0.00048623942429252165	Nocardioides piscis	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+538194	0.000172845038986187	Paracoccus huijuniae	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+1612172	0.00019449712236511545	Vicinamibacter silvestris	Vicinamibacter	Vicinamibacteraceae	Vicinamibacterales	Vicinamibacteria	Acidobacteriota					
+1522317	0.0002269117313365101	Nigerium massiliense	Nigerium	Propionibacteriaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+94138	0.00017828778890725794	Staphylococcus ureilyticus	Staphylococcus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					Staphylococcus cohnii species complex
+3036710	0.0002130701682040165	Acinetobacter sp. SAAs474	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+948519	0.0003079516353852637	Aeromonas rivipollensis	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+2778060	0.0001620798080975072	Aeromonas sp. FDAARGOS 1411	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+1798228	0.00025932769295601153	Blastococcus tunisiensis	Blastococcus	Geodermatophilaceae	Geodermatophilales	Actinomycetes	Actinomycetota					
+2682842	0.0003403675970047651	Sphingomonas horti	Sphingomonas	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+364039	0.00029884189981275414	Azohydromonas australica	Azohydromonas	Sphaerotilaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+1911421	0.00024311971214626083	Aridibacter nitratireducens	Aridibacter	Blastocatellaceae	Blastocatellales	Blastocatellia	Acidobacteriota					
+46125	0.0004376154818632695	Abiotrophia defectiva	Abiotrophia	Aerococcaceae	Lactobacillales	Bacilli	Bacillota					
+1214787	0.0006720644245143107	Paracoccus sediminis	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+88164	0.0002270073609488497	Lactobacillus fornicalis	Lactobacillus	Lactobacillaceae	Lactobacillales	Bacilli	Bacillota					
+493781	0.0001620798080975072	Falsibacillus pallidus	Falsibacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+3046382	0.00017828778890725794	Aristaeella hokkaidonensis	Aristaeella	Aristaeellaceae	Eubacteriales	Clostridia	Bacillota					
+2530390	0.00021070375052675939	Muribaculum gordoncarteri	Muribaculum	Muribaculaceae	Bacteroidales	Bacteroidia	Bacteroidota	FCB group				
+402596	0.0001620798080975072	Nocardioides exalbidus	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2822368	0.00019449576971700865	Novilysobacter luteus	Novilysobacter	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+1837743	0.0003403675970174773	Longivirga aurantiaca	Longivirga	Sporichthyaceae	Sporichthyales	Actinomycetes	Actinomycetota					
+2775420	0.00017828778890725794	Skermanella cutis	Skermanella	Azospirillaceae	Rhodospirillales	Alphaproteobacteria	Pseudomonadota					
+2894081	0.00019449576971700865	Nocardioides okcheonensis	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+3233380	0.0003403675970047651	Ruminococcus sp. JE7B6	Ruminococcus	Oscillospiraceae	Eubacteriales	Clostridia	Bacillota					
+2773677	0.000583487309151026	Aestuariimicrobium ganziense	Aestuariimicrobium	Propionibacteriaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2709392	0.0003727835586242666	Corynebacterium qintianiae	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+2558918	0.0002269117313365101	Nocardioides cynanchi	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2919376	0.00017829014770120508	Acinetobacter sp. AOR07_HL	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+1776736	0.00042140750105351877	Nocardioides astragali	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+1756185	0.00024311971214626083	Nocardioides opuntiae	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+670	0.00024311971214626083	Vibrio parahaemolyticus	Vibrio	Vibrionaceae	Vibrionales	Gammaproteobacteria	Pseudomonadota					Vibrio harveyi group
+3144973	0.0003727835586242666	Blastococcus montanus	Blastococcus	Geodermatophilaceae	Geodermatophilales	Actinomycetes	Actinomycetota					
+1473598	0.000269173729059981	Paludibaculum fermentans	Paludibaculum	Bryobacteraceae	Bryobacterales	Terriglobia	Acidobacteriota					
+389348	0.0002431197121462613	Candidatus Protochlamydia naegleriophila	Candidatus Protochlamydia	Parachlamydiaceae	Parachlamydiales	Chlamydiia	Chlamydiota	PVC group				
+2546226	0.0001904218559192437	Arenimonas terrae	Arenimonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+2849501	0.00017828778890756903	Nocardioides panacis	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+1049582	0.00029156361652420224	Deinococcus enclensis	Deinococcus	Deinococcaceae	Deinococcales	Deinococci	Deinococcota					
+624	0.0004700314434827709	Shigella sonnei	Shigella	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					
+556288	0.0003901620740350098	Brachybacterium saurashtrense	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+2810535	0.00017828778890725794	Microbacterium neungamense	Microbacterium	Microbacteriaceae	Micrococcales	Actinomycetes	Actinomycetota					
+1745966	0.00017828778890725794	Pontibacter rugosus	Pontibacter	Hymenobacteraceae	Cytophagales	Cytophagia	Bacteroidota	FCB group				
+768534	0.0003889915394340173	Sphingobacterium thermophilum	Sphingobacterium	Sphingobacteriaceae	Sphingobacteriales	Sphingobacteriia	Bacteroidota	FCB group				
+1463598	0.0002269117313365101	Paracoccus pacificus	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+360054	0.00020085771442278946	Bryobacter aggregatus	Bryobacter	Bryobacteraceae	Bryobacterales	Terriglobia	Acidobacteriota					
+2575923	0.00017828778890725794	Brevibacterium sp. CS2	Brevibacterium	Brevibacteriaceae	Micrococcales	Actinomycetes	Actinomycetota					
+2507162	0.0002269117313365101	Caproiciproducens sp. NJN-50	Caproiciproducens	Acutalibacteraceae	Eubacteriales	Clostridia	Bacillota					
+3094839	0.0004700314434827709	Chryseobacterium sp. HR92	Chryseobacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+1327343	0.00021070375052675939	Montanilutibacter psychrotolerans	Montanilutibacter	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+1206749	0.00030854430090647704	Nitrolancea hollandica	Nitrolancea	Sphaerobacteraceae	Sphaerobacterales	Thermomicrobia	Thermomicrobiota					
+3123041	0.000291743654575513	Massilia sp. METH4	Massilia	Oxalobacteraceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+3070997	0.00021070375052675939	Anaerocolumna sp. MB42-C2	Anaerocolumna	Lachnospiraceae	Lachnospirales	Clostridia	Bacillota					
+147645	0.0003158087740988989	Paracoccus yeei	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+3028808	0.0003611470595813686	Janibacter sp. DB-40	Janibacter	Intrasporangiaceae	Micrococcales	Actinomycetes	Actinomycetota					
+3374553	0.0002269117313365101	Pseudoduganella sp. UC29_106	Pseudoduganella	Oxalobacteraceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+2497878	0.00048623942429252165	Nocardioides guangzhouensis	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+57000	0.0002474562062453481	Amaricoccus kaplicensis	Amaricoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+362457	0.0002926994626828258	Acinetobacter sp. A2	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+2812555	0.00042140750105351877	Sphingomonas arenae	Sphingomonas	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+1907941	0.000405199520243768	Alkanindiges hydrocarboniclasticus	Alkanindiges	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+1341550	0.00017828778890725794	Cavicella subterranea	Cavicella	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+2663857	0.00022695853537923322	Nocardioides marmotae	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+38301	0.00021070375052675939	Corynebacterium minutissimum	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+2482751	0.0005510713475315245	Stutzerimonas nitrititolerans	Stutzerimonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+428991	0.00017828778890725794	Novosphingobium panipatense	Novosphingobium	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+1712675	0.0002269117313365101	Turicibacter sp. H121	Turicibacter	Turicibacteraceae	Erysipelotrichales	Erysipelotrichia	Bacillota					
+119000	0.0001620798080975072	Modicisalibacter muralis	Modicisalibacter	Halomonadaceae	Oceanospirillales	Gammaproteobacteria	Pseudomonadota					
+1708790	0.00024311971214626083	Tsuneonella rigui	Tsuneonella	Erythrobacteraceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+61645	0.00024311971214626083	Enterobacter asburiae	Enterobacter	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					Enterobacter cloacae complex
+2778065	0.00021070375052675939	Aeromonas sp. FDAARGOS 1416	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+674703	0.00019449576971700865	Rugositalea oryzae	Rugositalea	Nitrobacteraceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+83655	0.000291743654575513	Leclercia adecarboxylata	Leclercia	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					
+1341696	0.00021070375052675939	Rehaibacterium terrae	Rehaibacterium	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+425677	0.00025932769295601153	Labrys wisconsinensis	Labrys	Xanthobacteraceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+36805	0.000291743654575513	Microbacterium aurum	Microbacterium	Microbacteriaceae	Micrococcales	Actinomycetes	Actinomycetota					
+3108391	0.00021070375052675939	Altererythrobacter sp. H2	Altererythrobacter	Erythrobacteraceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+1339210	0.00019449576971700865	Enterovirga rhinocerotis	Enterovirga	Methylobacteriaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+1658620	0.00017828778890725794	Rubrivirga profundi	Rubrivirga	Rubricoccaceae	Rhodothermales	Rhodothermia	Rhodothermota	FCB group				
+2654281	0.00019449576971700865	Paracoccus sp. SMMA_5	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+438033	0.00017820009126009258	Ruminococcus gauvreauii	Ruminococcus	Oscillospiraceae	Eubacteriales	Clostridia	Bacillota					
+1680	0.00019449576971700865	Bifidobacterium adolescentis	Bifidobacterium	Bifidobacteriaceae	Bifidobacteriales	Actinomycetes	Actinomycetota					
+39689	0.00021070375052675939	Mycobacterium gallinarum	Mycobacterium	Mycobacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+2903142	0.0005022265417034093	Rhabdothermincola salaria	Rhabdothermincola	Iamiaceae	Acidimicrobiales	Acidimicrobiia	Actinomycetota					
+361183	0.0003079516353852637	Altererythrobacter epoxidivorans	Altererythrobacter	Erythrobacteraceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+1168729	0.0003889915394340173	Nocardioides zhouii	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2778053	0.00017828778890725794	Aeromonas sp. FDAARGOS 1404	Aeromonas	Aeromonadaceae	Aeromonadales	Gammaproteobacteria	Pseudomonadota					
+2487064	0.0001620798080975072	Chryseobacterium sp. G0186	Chryseobacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+29332	0.00017828778890725794	Domibacillus aminovorans	Domibacillus	Bacillaceae	Bacillales	Bacilli	Bacillota					
+2039631	0.00021070375052675939	Ramlibacter alkalitolerans	Ramlibacter	Comamonadaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+351215	0.00024312045002434468	Pseudokineococcus marinus	Pseudokineococcus	Kineosporiaceae	Kineosporiales	Actinomycetes	Actinomycetota					
+173361	0.00017828778890725794	Brachybacterium rhamnosum	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+1303027	0.0001782618371715615	Brasilonema stuposum	Brasilonema	Scytonemataceae	Nostocales	Cyanophyceae	Cyanobacteriota	Cyanobacteriota/Melainabacteria group				Bromeliae group (in: Brasilonema)
+3383589	0.00026355113284498474	Corynebacterium axilliensis	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+2010990	0.00027553567376576224	Paracoccus hibisci	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+3273802	0.00042479373604476856	Microvirga sp. RSM25	Microvirga	Methylobacteriaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+2728020	0.00022794415862215745	Massilia forsythiae	Massilia	Oxalobacteraceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+173364	0.0002269117313365101	Brachybacterium sacelli	Brachybacterium	Dermabacteraceae	Micrococcales	Actinomycetes	Actinomycetota					
+1168730	0.00042140750105351877	Nocardioides glacieisoli	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+2487133	0.0001620798080975072	Pseudidiomarina mangrovi	Pseudidiomarina	Idiomarinaceae	Alteromonadales	Gammaproteobacteria	Pseudomonadota					
+2735723	0.0001620798080975072	Turicibacter bilis	Turicibacter	Turicibacteraceae	Erysipelotrichales	Erysipelotrichia	Bacillota					
+44749	0.00024311971205691547	Sporobacter termitidis	Sporobacter	Oscillospiraceae	Eubacteriales	Clostridia	Bacillota					
+2486356	0.00021264107099238917	Qipengyuania marisflavi	Qipengyuania	Erythrobacteraceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+2576036	0.00019449576971700865	Nocardioides dongxiaopingii	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+1530191	0.00024311971214626083	Luteimonas terrae	Luteimonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+706184	0.0001620798080975072	Flavobacterium anseonense	Flavobacterium	Flavobacteriaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+2861282	0.00019449576971700865	Massilia sp. NP310	Massilia	Oxalobacteraceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+1772	0.0003079516353852637	Mycolicibacterium smegmatis	Mycolicibacterium	Mycobacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+1137988	0.00021070375052675939	Geodermatophilus tzadiensis	Geodermatophilus	Geodermatophilaceae	Geodermatophilales	Actinomycetes	Actinomycetota					
+2925844	0.00021070375052675939	Microbacterium sp. H1-D42	Microbacterium	Microbacteriaceae	Micrococcales	Actinomycetes	Actinomycetota					
+106648	0.0002110193864164113	Acinetobacter bereziniae	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+1242744	0.0003241596161950144	Georgenia sediminis	Georgenia	Allobogoriellaceae	Allobogoriellales	Actinomycetes	Actinomycetota					
+589104	0.00027553567376576224	Rhizobium kunmingense	Rhizobium	Rhizobiaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+40324	0.0003889915394340173	Stenotrophomonas maltophilia	Stenotrophomonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					Stenotrophomonas maltophilia group
+685828	0.0002269117313365101	Armatimonas rosea	Armatimonas	Armatimonadaceae	Armatimonadales	Armatimonadia	Armatimonadota					
+2778078	0.0001620798080975072	Corynebacterium sp. FDAARGOS 1242	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+2035356	0.0003241596161950144	Reyranella aquatilis	Reyranella	Reyranellaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+2963365	0.0003403675970047651	Turicibacter faecis	Turicibacter	Turicibacteraceae	Erysipelotrichales	Erysipelotrichia	Bacillota					
+729	0.00021070375052675939	Haemophilus parainfluenzae	Haemophilus	Pasteurellaceae	Pasteurellales	Gammaproteobacteria	Pseudomonadota					
+1395955	0.0003241596161950144	Solirubrobacter taibaiensis	Solirubrobacter	Solirubrobacteraceae	Solirubrobacterales	Thermoleophilia	Actinomycetota					
+370777	0.00018236170270502288	Arenimonas daejeonensis	Arenimonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota					
+932085	0.00017828778890725794	Pontibacter rhizosphera	Pontibacter	Hymenobacteraceae	Cytophagales	Cytophagia	Bacteroidota	FCB group				
+2796149	0.00017828778890725794	Paracoccus binzhouensis	Paracoccus	Paracoccaceae	Rhodobacterales	Alphaproteobacteria	Pseudomonadota					
+536441	0.0001620798080975072	Chryseobacterium taklimakanense	Chryseobacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+912594	0.0002269117313365101	Mycolicibacterium iranicum	Mycolicibacterium	Mycobacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+3114537	0.00019449576971700865	Pararoseomonas sp. SCSIO 73927	Pararoseomonas	Acetobacteraceae	Acetobacterales	Alphaproteobacteria	Pseudomonadota					
+69365	0.00019449576971700865	Microbacterium arabinogalactanolyticum	Microbacterium	Microbacteriaceae	Micrococcales	Actinomycetes	Actinomycetota					
+930972	0.00021070375052675939	Porifericola rhodea	Porifericola	Catalimonadaceae	Cytophagales	Cytophagia	Bacteroidota	FCB group				
+45677	0.00027540768710312556	Azohydromonas lata	Azohydromonas	Sphaerotilaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+1549638	0.00019449576971700865	Quisquiliibacterium transsilvanicum	Quisquiliibacterium	Burkholderiaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota					
+28035	0.0002269117313365101	Staphylococcus lugdunensis	Staphylococcus	Staphylococcaceae	Bacillales	Bacilli	Bacillota					
+1325935	0.00019449576971700865	Nocardioides massiliensis	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+1709002	0.00021070375052675939	Aerophototrophica crusticola	Aerophototrophica	Rhodospirillaceae	Rhodospirillales	Alphaproteobacteria	Pseudomonadota					
+160386	0.00030216307081035274	Corynebacterium casei	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+1717	0.0001620820016937973	Corynebacterium diphtheriae	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+3127639	0.0001620798080975072	Novosphingobium sp. BL-8A	Novosphingobium	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+2068657	0.00019449576971700865	Allosphingosinicella humi	Allosphingosinicella	Sphingomicrobiaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+2316025	0.00016631479680703215	Mediterraneibacter butyricigenes	Mediterraneibacter	Lachnospiraceae	Lachnospirales	Clostridia	Bacillota					
+39491	0.00017630707357679573	Agathobacter rectalis	Agathobacter	Lachnospiraceae	Lachnospirales	Clostridia	Bacillota					
+33918	0.0001620798080975072	Microbacterium maritypicum	Microbacterium	Microbacteriaceae	Micrococcales	Actinomycetes	Actinomycetota					
+909625	0.00019483938966223776	Rubrobacter aplysinae	Rubrobacter	Rubrobacteraceae	Rubrobacterales	Rubrobacteria	Actinomycetota					
+2599600	0.00019449576971700865	Nitratireductor mangrovi	Nitratireductor	Phyllobacteriaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+673521	0.0002269117313365101	Trujillonella endophytica	Trujillonella	Geodermatophilaceae	Geodermatophilales	Actinomycetes	Actinomycetota					
+1322	0.0002269117313365101	Blautia hansenii	Blautia	Lachnospiraceae	Lachnospirales	Clostridia	Bacillota					
+712435	0.00017828778890725794	Porphyromonas sp. oral taxon 275	Porphyromonas	Porphyromonadaceae	Bacteroidales	Bacteroidia	Bacteroidota	FCB group				
+2211183	0.0001620798080975072	Evtepia gabavorous	Evtepia		Eubacteriales	Clostridia	Bacillota					
+1510150	0.00017828778890725794	Permianibacter aggregans	Permianibacter	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota					
+292800	0.00019449576971700865	Flavonifractor plautii	Flavonifractor	Oscillospiraceae	Eubacteriales	Clostridia	Bacillota					
+83455	0.0001620798080975072	Myxococcus stipitatus	Myxococcus	Myxococcaceae	Myxococcales	Myxococcia	Myxococcota					
+472693	0.0001620798080975072	Pantoea eucrina	Pantoea	Erwiniaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota					
+43768	0.00019449576971700865	Corynebacterium matruchotii	Corynebacterium	Corynebacteriaceae	Mycobacteriales	Actinomycetes	Actinomycetota					
+89153	0.00025932733118847205	[Clostridium] hylemonae	Lachnoclostridium	Lachnospiraceae	Lachnospirales	Clostridia	Bacillota					
+2913621	0.0002269117313365101	Prevotella sp. E9-3	Prevotella	Prevotellaceae	Bacteroidales	Bacteroidia	Bacteroidota	FCB group				
+1940611	0.00024311971214626083	Conexibacter stalactiti	Conexibacter	Conexibacteraceae	Solirubrobacterales	Thermoleophilia	Actinomycetota					
+407019	0.0001620798080975072	Sphingomonas astaxanthinifaciens	Sphingomonas	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+2665495	0.0003079516353852637	Phenylobacterium terrae	Phenylobacterium	Caulobacteraceae	Caulobacterales	Alphaproteobacteria	Pseudomonadota					
+2202825	0.0001620798080975072	Methylobacterium durans	Methylobacterium	Methylobacteriaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota					
+106649	0.0002107037499388238	Acinetobacter guillouiae	Acinetobacter	Moraxellaceae	Moraxellales	Gammaproteobacteria	Pseudomonadota					
+2860199	0.0001620798080975072	Qipengyuania pacifica	Qipengyuania	Erythrobacteraceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+28251	0.00017828778890725794	Ornithobacterium rhinotracheale	Ornithobacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	FCB group				
+2917724	0.0001620798080975072	Nocardioides sp. TF02-7	Nocardioides	Nocardioidaceae	Propionibacteriales	Actinomycetes	Actinomycetota					
+428990	0.0001620798080975072	Novosphingobium mathurense	Novosphingobium	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota					
+unmapped	0.0											
+mapped_filtered	0.0											
+mapped_unclassified	0.0											
